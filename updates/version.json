@@ -1,11 +1,11 @@
 {
-  "version": "2.46.8",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.46.8.zip",
-  "sha256": "2d40998516f8cf1bdcfcfefc16ff5f934446e1f17ba00b8c4c8f8e05d245b035",
-  "sig": "7DbjkmD9SAB1gPCT5e6jO8C2m+OgaO6e4fWiijt6La6GqeEYo4PJalwLDn+YDTewvv1MjjwIQC5cSHLk5XySAg==",
+  "version": "2.46.9",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.46.9.zip",
+  "sha256": "e25d202dfa2c4a0ac5082d9628526d5d45f8207da309a31cb320a084aee871d6",
+  "sig": "opTYImj3/yh+SXJrZEJgmu0le4glHICZbKO9djrAaupn2u+DhYbaNUKBwUYZJ9F3Ne6k83kV+vTl/wth6YkmBw==",
   "notes": [
-    "🪙 Ahora se paga con USDT por TRC20, BEP20 o Polygon (desde Binance, Lemon Cash, Bybit…)",
-    "🧹 Se quitaron los métodos de pago que ya no se usan"
+    "💳 Ya puedes pagar con tarjeta de crédito o débito y tu licencia se activa sola al pegar la clave",
+    "🪙 USDT sigue disponible por TRC20, BEP20, Polygon y ERC20"
   ],
   "fecha": "2026-12-06"
 }
