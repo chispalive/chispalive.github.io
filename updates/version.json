@@ -1,10 +1,10 @@
 {
-  "version": "2.46.6",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.46.6.zip",
-  "sha256": "196874de24a8e47e7bf3987bb6cabfb168d53303c82a73d346152ba52abf059d",
-  "sig": "NDCEiGtr0ABuwDDfWgq6tJsFmoE+pbLw6vnPaQf55K3wCfKatN1lstU1wSpav/Lyd74lj3YHmaaUvg9PskEiCg==",
+  "version": "2.46.7",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.46.7.zip",
+  "sha256": "6956ebdc83ab2a2f2a900e7f4eb58129967ebc5c16b02ef31d43f4b3bccc3ddb",
+  "sig": "3yZP+gIcz/UMoz5aWSipKusZT1rtN5EnwbfI1LEM06BiKasKCL1ESUW3CMGFhzmx92ILtrBeDXZriteVSqzLCg==",
   "notes": [
-    "🛡️ Las actualizaciones de internet se comprueban con la firma del archivo completo, y los zips de tu PC con la firma archivo por archivo"
+    "🌐 La web y las actualizaciones ahora están en chispalive.github.io"
   ],
   "fecha": "2026-12-06"
 }
