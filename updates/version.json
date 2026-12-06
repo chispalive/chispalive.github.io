@@ -1,10 +1,12 @@
 {
-  "version": "2.47.0",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.47.0.zip",
-  "sha256": "cc0d8da8487f7af7126c49a1672d33af42a05d2361df7819052dd638abf78283",
-  "sig": "ET4w2aFOkMa5q0zeO2+e4Md9lNNvVBsSLm0KXB7DTEY8k43CW001afr3QhKUVzmhfuYa+olQntPwH/I6w2Q9Dg==",
+  "version": "2.47.1",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.47.1.zip",
+  "sha256": "2beae7983e8554ced3eb2dde0a60b30e2330a9eac0d8523dcd7f798559888b45",
+  "sig": "Lm5VReU72px5wAGrbaz9zM1fbBMKlYj/X95q/btyev9XuV6RFBgDKZ5NRV2u9a5pr4rb43f8YYalzc94T4fZDg==",
   "notes": [
-    "🔧 La página 💎 Licencia vuelve a mostrarse bien"
+    "🛟 Si una actualización no abre bien en tu PC, ChispaLive vuelve solo a tu versión anterior",
+    "✅ Cada versión se revisa automáticamente antes de salir",
+    "💳 Los precios con tarjeta se ven con sus centavos"
   ],
   "fecha": "2026-12-06"
 }
