@@ -1,12 +1,11 @@
 {
-  "version": "2.47.1",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.47.1.zip",
-  "sha256": "2beae7983e8554ced3eb2dde0a60b30e2330a9eac0d8523dcd7f798559888b45",
-  "sig": "Lm5VReU72px5wAGrbaz9zM1fbBMKlYj/X95q/btyev9XuV6RFBgDKZ5NRV2u9a5pr4rb43f8YYalzc94T4fZDg==",
+  "version": "2.47.2",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.47.2.zip",
+  "sha256": "ca88ea4b29cd463d07cbb1b8a36ac118e39e5cbdc00556285cef9de135da82ba",
+  "sig": "svKzlwJa5h7Pd4zFVUyajAlN6H5U8idTatriw6ecK3Pd2FS/E/q4B+LRAhY9sZD0lG8ZYo7kmgTmMxoD2ok0DA==",
   "notes": [
-    "🛟 Si una actualización no abre bien en tu PC, ChispaLive vuelve solo a tu versión anterior",
-    "✅ Cada versión se revisa automáticamente antes de salir",
-    "💳 Los precios con tarjeta se ven con sus centavos"
+    "🐞 Nuevo en ⚙️ Ajustes: si algo falla, ChispaLive lo anota y puedes copiar el reporte para mandarlo por Discord",
+    "🧪 Las actualizaciones se prueban primero antes de llegar a todos"
   ],
   "fecha": "2026-12-06"
 }
