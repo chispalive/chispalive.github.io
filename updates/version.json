@@ -1,11 +1,10 @@
 {
-  "version": "2.46.9",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.46.9.zip",
-  "sha256": "e25d202dfa2c4a0ac5082d9628526d5d45f8207da309a31cb320a084aee871d6",
-  "sig": "opTYImj3/yh+SXJrZEJgmu0le4glHICZbKO9djrAaupn2u+DhYbaNUKBwUYZJ9F3Ne6k83kV+vTl/wth6YkmBw==",
+  "version": "2.47.0",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.47.0.zip",
+  "sha256": "cc0d8da8487f7af7126c49a1672d33af42a05d2361df7819052dd638abf78283",
+  "sig": "ET4w2aFOkMa5q0zeO2+e4Md9lNNvVBsSLm0KXB7DTEY8k43CW001afr3QhKUVzmhfuYa+olQntPwH/I6w2Q9Dg==",
   "notes": [
-    "💳 Ya puedes pagar con tarjeta de crédito o débito y tu licencia se activa sola al pegar la clave",
-    "🪙 USDT sigue disponible por TRC20, BEP20, Polygon y ERC20"
+    "🔧 La página 💎 Licencia vuelve a mostrarse bien"
   ],
   "fecha": "2026-12-06"
 }
