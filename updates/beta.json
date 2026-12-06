@@ -1,0 +1,13 @@
+{
+  "version": "2.48.0",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.0.zip",
+  "sha256": "6f28bca026d082381978f9f2d43106e89dbe36e8851d03497b7227021686a459",
+  "sig": "t/ejIYPBTBK+96egpD38npN2vbLIPUWTakvmQBYAthyAjR2eXPDKmC1qEzskljdbK2EmSwPpUpGAlnR8vJsRDw==",
+  "notes": [
+    "🎁 Alertas de regalos nuevas: medallón con rayos de luz, anillo de colores en el avatar, nombre brillante y \"x3\" cuando mandan varios",
+    "💬 Chat: burbujas más grandes, cada viewer con su color y los regalos resaltados en dorado",
+    "🏆 Top donadores: oro, plata y bronce con corona para el primero",
+    "🎯 Barra de meta: más grande, con rayas animadas, chispa en la punta y \"+N\" cada vez que sube"
+  ],
+  "fecha": "2026-12-06"
+}
