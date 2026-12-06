@@ -1,10 +1,11 @@
 {
-  "version": "2.46.7",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.46.7.zip",
-  "sha256": "6956ebdc83ab2a2f2a900e7f4eb58129967ebc5c16b02ef31d43f4b3bccc3ddb",
-  "sig": "3yZP+gIcz/UMoz5aWSipKusZT1rtN5EnwbfI1LEM06BiKasKCL1ESUW3CMGFhzmx92ILtrBeDXZriteVSqzLCg==",
+  "version": "2.46.8",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.46.8.zip",
+  "sha256": "2d40998516f8cf1bdcfcfefc16ff5f934446e1f17ba00b8c4c8f8e05d245b035",
+  "sig": "7DbjkmD9SAB1gPCT5e6jO8C2m+OgaO6e4fWiijt6La6GqeEYo4PJalwLDn+YDTewvv1MjjwIQC5cSHLk5XySAg==",
   "notes": [
-    "🌐 La web y las actualizaciones ahora están en chispalive.github.io"
+    "🪙 Ahora se paga con USDT por TRC20, BEP20 o Polygon (desde Binance, Lemon Cash, Bybit…)",
+    "🧹 Se quitaron los métodos de pago que ya no se usan"
   ],
   "fecha": "2026-12-06"
 }
