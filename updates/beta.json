@@ -1,11 +1,10 @@
 {
-  "version": "2.48.4",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.4.zip",
-  "sha256": "7e7af4623af1d5b76a3887f3c01a956a972149ae7625c5c21deaaf780a788fa4",
-  "sig": "YxVeWhcrfX5m4W6KYDfE4Vp7s398cbhjhx/DExGnvg1OOG48cqua4dNKVWk8VMHuiTDiysQKwEOi0bVkR/1ABQ==",
+  "version": "2.48.5",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.5.zip",
+  "sha256": "0e7dc14189956e9534044fc6efbf8576dcc6dbc171ec458bfdd48b070eeb220b",
+  "sig": "RU73WX1QEVa4pfGhzOzRCubg8UL9GElwiNfMR/fEH+9frI+culb7RE296yYWUWnbGfrvpau7B+4sjX1U5dcMAw==",
   "notes": [
-    "🎬 Nuevo en el Inicio: \"¿Qué live vas a hacer hoy?\" Eliges Gaming, Charla, Subastas, Juegos o PK y ChispaLive prende lo que va",
-    "🔗 Al elegir una plantilla te muestra los links que tienes que poner en OBS, listos para copiar"
+    "💰 En Ventas ahora puedes quitar con ✕ las claves de prueba, para que solo cuenten las ventas reales (la clave sigue funcionando)"
   ],
   "fecha": "2026-12-08"
 }
