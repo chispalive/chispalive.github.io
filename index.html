@@ -434,6 +434,15 @@ section h2::after { content: ''; display: block; width: 72px; height: 5px; borde
 .peek { width: 160px; top: -128px; }
 .bear-q { width: 150px; }
 @media (max-width: 700px) { .peek { width: 112px; top: -88px; } .bear-q { width: 110px; } }
+
+/* Botón grande de descarga con la prueba gratis */
+.btn.big-dl { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px 16px 20px; font-size: 1.15rem; line-height: 1.15; text-align: left; box-shadow: 0 10px 34px rgba(255,106,43,.45); animation: dlPulse 2.4s ease-in-out infinite; }
+.btn.big-dl b { display: block; font-size: 1.3rem; letter-spacing: .01em; }
+.btn.big-dl small { display: block; font-size: .82rem; font-weight: 600; opacity: .9; margin-top: 2px; }
+.btn.big-dl .dl-ic { font-size: 1.9rem; }
+@keyframes dlPulse { 50% { box-shadow: 0 10px 44px rgba(255,106,43,.75), 0 0 0 6px rgba(255,106,43,.15); } }
+@media (prefers-reduced-motion: reduce) { .btn.big-dl { animation: none; } }
+.dl-meta { margin-top: 12px; font-size: .88rem; opacity: .75; }
 </style>
 </head>
 <body>
@@ -444,7 +453,7 @@ section h2::after { content: ''; display: block; width: 72px; height: 5px; borde
       <a href="#juegos" data-en="Games">Juegos</a><a href="#instalar" data-en="Setup">Instalación</a><a href="#panel" data-en="The panel">El panel</a><a href="#novedades" data-en="What's new">Novedades</a><a href="#precios" data-en="Pricing">Precios</a><a href="#preguntas" data-en="FAQ">Preguntas</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" id="l-es" aria-pressed="true">ES</button><button type="button" id="l-en" aria-pressed="false">EN</button></div>
-    <a class="btn pri" href="https://discord.gg/xwXS5TdtEY" target="_blank" rel="noopener" data-en="Try it free">Probar gratis</a>
+    <a class="btn pri" href="descargar/ChispaLive-Setup.exe" download data-en="Download free">⬇️ Descargar gratis</a>
   </div>
 </header>
 
@@ -455,9 +464,10 @@ section h2::after { content: ''; display: block; width: 72px; height: 5px; borde
         <h1 class="rv" data-en="Gifts move the game">Tus regalos mueven el juego</h1>
         <p class="lead rv" style="--i:1" data-en="Games and overlays for your TikTok LIVE. Someone sends a rose and their horse moves ahead; a GG hits the boss. It runs on your PC and you add it to OBS or LIVE Studio like any other source.">Juegos y overlays para tu TikTok LIVE. Te mandan una rosa y su caballo avanza; un GG le pega al jefe. Corre en tu PC y lo pones en OBS o LIVE Studio como una fuente más.</p>
         <div class="cta rv" style="--i:2">
-          <a class="btn pri" href="https://discord.gg/xwXS5TdtEY" target="_blank" rel="noopener" data-en="Try 3 days free">Probar 3 días gratis</a>
+          <a class="btn pri big-dl" href="descargar/ChispaLive-Setup.exe" download><span class="dl-ic" aria-hidden="true">⬇️</span><span><b data-en="Try it 3 days FREE">Pruébalo 3 días GRATIS</b><small data-en="Download for Windows · no card">Descargar para Windows · sin tarjeta</small></span></a>
           <a class="link" href="#precios"><b data-en="See pricing">Ver precios</b> <span aria-hidden="true">→</span></a>
         </div>
+        <p class="dl-meta rv" style="--i:3" data-en="Windows 10 and 11 · 30 MB · everything unlocked for 3 days">Windows 10 y 11 · 30 MB · todo desbloqueado por 3 días</p>
         <p class="facts rv" style="--i:3"><span data-en="<b>21</b> games"><b>21</b> juegos</span><span data-en="<b>11</b> widgets"><b>11</b> widgets</span><span data-en="Spanish and English">Español e inglés</span><span data-en="No card to try">Sin tarjeta para probar</span></p>
       </div>
 
@@ -520,6 +530,7 @@ section h2::after { content: ''; display: block; width: 72px; height: 5px; borde
       <div>
         <h2 class="rv" data-en="Set up in one minute">Lo instalas en un minuto</h2>
         <ol class="rv" style="--i:1">
+          <li data-en="Download ChispaLive and open the installer. If Windows says &quot;Windows protected your PC&quot;, tap More info → Run anyway."><a href="descargar/ChispaLive-Setup.exe" download><b>Descarga ChispaLive</b></a> y abre el instalador. Si Windows dice «Windows protegió tu PC», toca <b>Más información → Ejecutar de todas formas</b>.</li>
           <li data-en="Type your TikTok username and hit Connect.">Escribe tu usuario de TikTok y dale Conectar.</li>
           <li data-en="Pick a game and copy its link.">Elige un juego y copia su link.</li>
           <li data-en="In OBS or LIVE Studio, add a Browser source.">En OBS o LIVE Studio, agrega una Fuente de navegador.</li>
@@ -692,9 +703,9 @@ section h2::after { content: ''; display: block; width: 72px; height: 5px; borde
     <div class="wrap">
       <div>
         <h2 class="rv" data-en="Debut it on your live tonight">Estrénalo en tu live esta noche</h2>
-        <p class="lead rv" style="--i:1" data-en="Ask for the trial on Discord, set up your game with the simulator and go live. Three days with everything unlocked.">Pide la prueba por Discord, arma tu juego con el simulador y sal en vivo. Tres días con todo desbloqueado.</p>
+        <p class="lead rv" style="--i:1" data-en="Download it, set up your game with the simulator and go live. Three days with everything unlocked, no card.">Descárgalo, arma tu juego con el simulador y sal en vivo. Tres días con todo desbloqueado, sin tarjeta.</p>
       </div>
-      <div class="cta rv" style="--i:2"><a class="btn pri" href="https://discord.gg/xwXS5TdtEY" target="_blank" rel="noopener" data-en="Try 3 days free">Probar 3 días gratis</a></div>
+      <div class="cta rv" style="--i:2"><a class="btn pri big-dl" href="descargar/ChispaLive-Setup.exe" download><span class="dl-ic" aria-hidden="true">⬇️</span><span><b data-en="Try it 3 days FREE">Pruébalo 3 días GRATIS</b><small data-en="Download for Windows · no card">Descargar para Windows · sin tarjeta</small></span></a></div>
     </div>
     <div class="wrap word-row rv"><p class="word" aria-hidden="true">ChispaLive</p><div class="party" aria-hidden="true"><img src="oso.webp" alt=""><i style="--a:0deg;--d:120px;--c:#ffd23f;--t:0s"></i><i style="--a:40deg;--d:140px;--c:#ff2e7e;--t:0.1s"></i><i style="--a:80deg;--d:110px;--c:#ff6a2b;--t:0.2s"></i><i style="--a:130deg;--d:150px;--c:#33d69f;--t:0.05s"></i><i style="--a:175deg;--d:120px;--c:#a78bfa;--t:0.15s"></i><i style="--a:220deg;--d:140px;--c:#ffd23f;--t:0.25s"></i><i style="--a:265deg;--d:115px;--c:#ff2e7e;--t:0.1s"></i><i style="--a:310deg;--d:150px;--c:#ff6a2b;--t:0.2s"></i><i style="--a:350deg;--d:130px;--c:#38bdf8;--t:0.3s"></i></div></div>
   </div>
