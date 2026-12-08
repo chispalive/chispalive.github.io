@@ -1,11 +1,12 @@
 {
-  "version": "2.47.2",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.47.2.zip",
-  "sha256": "ca88ea4b29cd463d07cbb1b8a36ac118e39e5cbdc00556285cef9de135da82ba",
-  "sig": "svKzlwJa5h7Pd4zFVUyajAlN6H5U8idTatriw6ecK3Pd2FS/E/q4B+LRAhY9sZD0lG8ZYo7kmgTmMxoD2ok0DA==",
+  "version": "2.48.2",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.2.zip",
+  "sha256": "8392946c9ad05c6e89dd20bc097da93578b5a298ec5617887859ce36a888c329",
+  "sig": "tIB1JWIxijJslQBpyrbBOLwWh/PK+e6BzU/sSpUN7Dr/Zp9Vf8RS0/xDwlghgKGs7bv4cxx189WNJlnDe10EBA==",
   "notes": [
-    "🐞 Nuevo en ⚙️ Ajustes: si algo falla, ChispaLive lo anota y puedes copiar el reporte para mandarlo por Discord",
-    "🧪 Las actualizaciones se prueban primero antes de llegar a todos"
+    "🎁 Alertas, 💬 chat, 🏆 top y 🎯 meta rediseñados: más grandes y llamativos",
+    "🎯 Alerta por regalo: elige un regalo y ponle su propio GIF, texto, sonido y efecto",
+    "🪟 Ya no se abre una ventana negra al abrir ChispaLive"
   ],
-  "fecha": "2026-12-06"
+  "fecha": "2026-12-08"
 }
