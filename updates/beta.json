@@ -1,13 +1,11 @@
 {
-  "version": "2.48.0",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.0.zip",
-  "sha256": "6f28bca026d082381978f9f2d43106e89dbe36e8851d03497b7227021686a459",
-  "sig": "t/ejIYPBTBK+96egpD38npN2vbLIPUWTakvmQBYAthyAjR2eXPDKmC1qEzskljdbK2EmSwPpUpGAlnR8vJsRDw==",
+  "version": "2.48.1",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.1.zip",
+  "sha256": "6d81f6724684519e53daf3ce03a76ef66cf9e8aa322bb8e17c1ca69731ccd619",
+  "sig": "MAiliVKdw2zAMOkNgNyOdDDHRHClPnruC+0PKr0YyYzbbXhx253LD3wu/kfFd0AIPeiNHoqQjJJBfGfOR67JBQ==",
   "notes": [
-    "🎁 Alertas de regalos nuevas: medallón con rayos de luz, anillo de colores en el avatar, nombre brillante y \"x3\" cuando mandan varios",
-    "💬 Chat: burbujas más grandes, cada viewer con su color y los regalos resaltados en dorado",
-    "🏆 Top donadores: oro, plata y bronce con corona para el primero",
-    "🎯 Barra de meta: más grande, con rayas animadas, chispa en la punta y \"+N\" cada vez que sube"
+    "🎯 Nuevo en 🔔 Alertas: elige un regalo (por ejemplo el Corazón de 1 moneda) y ponle su propio GIF, texto, título, sonido y efecto",
+    "✨ Incluye los overlays nuevos: alertas, chat, top y meta más llamativos"
   ],
-  "fecha": "2026-12-06"
+  "fecha": "2026-12-08"
 }
