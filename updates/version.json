@@ -1,12 +1,11 @@
 {
-  "version": "2.48.2",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.2.zip",
-  "sha256": "8392946c9ad05c6e89dd20bc097da93578b5a298ec5617887859ce36a888c329",
-  "sig": "tIB1JWIxijJslQBpyrbBOLwWh/PK+e6BzU/sSpUN7Dr/Zp9Vf8RS0/xDwlghgKGs7bv4cxx189WNJlnDe10EBA==",
+  "version": "2.48.3",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.3.zip",
+  "sha256": "f55b3caa2df36d12fd733748facc1780f4736e7db8aa442e8124dad1745af44a",
+  "sig": "WK85DJ7PciOKUCiZLajYW/6xWkaSTiY27ySAW7zl/kZEu0OYseBtY+m5hz4O0j73EHDJyLNr6EGSH3SG1PzSCQ==",
   "notes": [
-    "🎁 Alertas, 💬 chat, 🏆 top y 🎯 meta rediseñados: más grandes y llamativos",
-    "🎯 Alerta por regalo: elige un regalo y ponle su propio GIF, texto, sonido y efecto",
-    "🪟 Ya no se abre una ventana negra al abrir ChispaLive"
+    "🎙️ Oso nuevo en Voz del chat y ⚡ en Acciones, igualitos al oso de ChispaLive",
+    "🖥️ El ícono del programa ahora es el oso nuevo"
   ],
   "fecha": "2026-12-08"
 }
