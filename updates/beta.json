@@ -1,11 +1,11 @@
 {
-  "version": "2.48.3",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.3.zip",
-  "sha256": "f55b3caa2df36d12fd733748facc1780f4736e7db8aa442e8124dad1745af44a",
-  "sig": "WK85DJ7PciOKUCiZLajYW/6xWkaSTiY27ySAW7zl/kZEu0OYseBtY+m5hz4O0j73EHDJyLNr6EGSH3SG1PzSCQ==",
+  "version": "2.48.4",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.4.zip",
+  "sha256": "7e7af4623af1d5b76a3887f3c01a956a972149ae7625c5c21deaaf780a788fa4",
+  "sig": "YxVeWhcrfX5m4W6KYDfE4Vp7s398cbhjhx/DExGnvg1OOG48cqua4dNKVWk8VMHuiTDiysQKwEOi0bVkR/1ABQ==",
   "notes": [
-    "🎙️ Oso nuevo en Voz del chat y ⚡ en Acciones, igualitos al oso de ChispaLive",
-    "🖥️ El ícono del programa ahora es el oso nuevo"
+    "🎬 Nuevo en el Inicio: \"¿Qué live vas a hacer hoy?\" Eliges Gaming, Charla, Subastas, Juegos o PK y ChispaLive prende lo que va",
+    "🔗 Al elegir una plantilla te muestra los links que tienes que poner en OBS, listos para copiar"
   ],
   "fecha": "2026-12-08"
 }
