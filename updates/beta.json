@@ -1,11 +1,11 @@
 {
-  "version": "2.48.6",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.6.zip",
-  "sha256": "a30c4a3eba06e19f7b2d6c16a32d7895ea4dab0b3cd60b974fcb7cdbe4a7e91a",
-  "sig": "e+iJqQ+kMIfZKeCrzmcoSQZRqtbVlHLHRqk8gK1vLW3M7Znw7uLikLXWnVn8wKpTZHPj8ljV8/EQS+SbUffIAQ==",
+  "version": "2.48.7",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.7.zip",
+  "sha256": "2134bafbbc70e192fec2e9d1d699237571801ca990ddee950d9460cff62fe78e",
+  "sig": "hn43VOLQRO2oJRvnyyZFXbGJEoRuwfzURXxBeSbJu5/pOZeQvxWdACDWfMUTjlWGmUj1wTzaalfISe9MxIe/CA==",
   "notes": [
-    "📡 Para conectarte solo escribe tu usuario de TikTok y toca Conectar",
-    "🛠️ Las opciones de conexión avanzada ahora están escondidas en Ajustes → \"¿Problemas para conectar?\" (solo si las necesitas)",
+    "🎉 Pantalla de bienvenida animada la primera vez que abres ChispaLive: solo escribes tu usuario de TikTok y listo",
+    "📡 Las opciones de conexión avanzada ahora están escondidas en Ajustes → \"¿Problemas para conectar?\"",
     "💰 En Ventas puedes quitar con ✕ las claves de prueba"
   ],
   "fecha": "2026-12-09"
