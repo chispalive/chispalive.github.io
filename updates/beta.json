@@ -1,12 +1,12 @@
 {
-  "version": "2.49.1",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.1.zip",
-  "sha256": "6d53eceb538225f51bbcacfe0ff99d0b9020ac5d954cf90f153cb5ba3aae1099",
-  "sig": "+JnObdjuX3j8UHNNfZX0YE1RJDHecAZqOnC5G6N5QcHE6GrtnrpqwIdaOyILqiYR38T+zeJPS4frY1iYKV5RBw==",
+  "version": "2.49.2",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.2.zip",
+  "sha256": "0100f5f1a8036c252d25cf6ee2ebafcb8eedeb0c516df89e6358edeff273fb37",
+  "sig": "ECUkUJ3vtKrOT4KL93pNCGYTs491yUrRvLLLera53LfpdrFXsPLSgr0DuzdupIcAoDO/dYLWfEhJIDCFwoGuDQ==",
   "notes": [
-    "🏟️ Penales ahora se juega en un estadio de noche con hinchas y luces",
-    "🥅 Arco nuevo con postes brillantes y red de verdad, bien parado en el pasto",
-    "🧤 Portero nuevo más detallado: camiseta con el 1, guantes dorados y cara animada"
+    "🥤 Batido loco: licuadora de verdad en una cocina, frutas reales que caen y el batido gira adentro",
+    "🏰 Castillos: castillos de piedra con grietas y cañones, junto a un río entre colinas",
+    "🐎 Carrera: caballo, conejo, tortuga y pato ilustrados corriendo sobre pasto"
   ],
   "fecha": "2026-12-09"
 }
