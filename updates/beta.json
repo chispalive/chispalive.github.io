@@ -1,12 +1,11 @@
 {
-  "version": "2.48.7",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.7.zip",
-  "sha256": "2134bafbbc70e192fec2e9d1d699237571801ca990ddee950d9460cff62fe78e",
-  "sig": "hn43VOLQRO2oJRvnyyZFXbGJEoRuwfzURXxBeSbJu5/pOZeQvxWdACDWfMUTjlWGmUj1wTzaalfISe9MxIe/CA==",
+  "version": "2.48.8",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.8.zip",
+  "sha256": "54df3b7f6dfc01b6d9ce0fb2d4afc81c9488d68499bb7108912bf6e1e2846316",
+  "sig": "ZcQgSK5U9K/+KIVnlDF/2f9pJa27kNe2Kb3eDDXIjUZUbu/Fw8KDcE42CrwWTjFasNarUimT5OyiF1KpRuoqDA==",
   "notes": [
-    "🎉 Pantalla de bienvenida animada la primera vez que abres ChispaLive: solo escribes tu usuario de TikTok y listo",
-    "📡 Las opciones de conexión avanzada ahora están escondidas en Ajustes → \"¿Problemas para conectar?\"",
-    "💰 En Ventas puedes quitar con ✕ las claves de prueba"
+    "⚠️ Los juegos de suerte (Ruleta, Lucky Roll, Spin Royale, Sorteo, Bingo y Tragamonedas) ahora te avisan qué no prometer para no tener problemas con TikTok",
+    "📜 Nueva ventana \"Reglas de TikTok\": qué se puede y qué no con los juegos de regalos (en Ajustes y en la guía ❓)"
   ],
   "fecha": "2026-12-09"
 }
