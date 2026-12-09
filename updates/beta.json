@@ -1,12 +1,12 @@
 {
-  "version": "2.49.0",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.0.zip",
-  "sha256": "fe9e96ba0fb086aa5ad92f5c13ceaa0bc15ba23d12cee8bef2e390ed0b482b0f",
-  "sig": "9mutVygRi8L8733N/t0K1F09Nw+UQrM4CFhVTEay4eivTr11gAJv3FYikql+VvupiMXCuUvrrL7ZUqE8MDWHAg==",
+  "version": "2.49.1",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.1.zip",
+  "sha256": "6d53eceb538225f51bbcacfe0ff99d0b9020ac5d954cf90f153cb5ba3aae1099",
+  "sig": "+JnObdjuX3j8UHNNfZX0YE1RJDHecAZqOnC5G6N5QcHE6GrtnrpqwIdaOyILqiYR38T+zeJPS4frY1iYKV5RBw==",
   "notes": [
-    "🥤 La Tragamonedas ahora es el Batido loco: cada regalo hace caer 3 frutas a la licuadora y, si salen iguales, ganas puntos",
-    "🐻 Con 🐻🐻🐻 sale el MEGA BATIDO con confeti y salpicones",
-    "✅ Ya no parece casino: más seguro con las reglas de TikTok"
+    "🏟️ Penales ahora se juega en un estadio de noche con hinchas y luces",
+    "🥅 Arco nuevo con postes brillantes y red de verdad, bien parado en el pasto",
+    "🧤 Portero nuevo más detallado: camiseta con el 1, guantes dorados y cara animada"
   ],
   "fecha": "2026-12-09"
 }
