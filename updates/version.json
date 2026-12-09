@@ -1,11 +1,12 @@
 {
-  "version": "2.48.4",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.4.zip",
-  "sha256": "7e7af4623af1d5b76a3887f3c01a956a972149ae7625c5c21deaaf780a788fa4",
-  "sig": "YxVeWhcrfX5m4W6KYDfE4Vp7s398cbhjhx/DExGnvg1OOG48cqua4dNKVWk8VMHuiTDiysQKwEOi0bVkR/1ABQ==",
+  "version": "2.48.7",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.7.zip",
+  "sha256": "2134bafbbc70e192fec2e9d1d699237571801ca990ddee950d9460cff62fe78e",
+  "sig": "hn43VOLQRO2oJRvnyyZFXbGJEoRuwfzURXxBeSbJu5/pOZeQvxWdACDWfMUTjlWGmUj1wTzaalfISe9MxIe/CA==",
   "notes": [
-    "🎬 Nuevo en el Inicio: \"¿Qué live vas a hacer hoy?\" Eliges Gaming, Charla, Subastas, Juegos o PK y ChispaLive prende lo que va",
-    "🔗 Al elegir una plantilla te muestra los links que tienes que poner en OBS, listos para copiar"
+    "🎉 Pantalla de bienvenida animada la primera vez que abres ChispaLive: solo escribes tu usuario de TikTok y listo",
+    "📡 Las opciones de conexión avanzada ahora están escondidas en Ajustes → \"¿Problemas para conectar?\"",
+    "💰 En Ventas puedes quitar con ✕ las claves de prueba"
   ],
-  "fecha": "2026-12-08"
+  "fecha": "2026-12-09"
 }
