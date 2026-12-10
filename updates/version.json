@@ -1,17 +1,18 @@
 {
-  "version": "2.49.8",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.8.zip",
-  "sha256": "b452d1d5e7a7e2ad55aa7118b71c019410a80229f20bb5a1f4447adc4eed9bd3",
-  "sig": "LvgYRcMJlqyoVh5g3TgMWyZXDoUiKJTszyyl6a1nZ9GO1nTmZZ/1SFAefd6I/F15sPNSIedXH4bGgdTSs2l3Cg==",
+  "version": "2.49.9",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.9.zip",
+  "sha256": "8d10fa057a02884663514d9361f289ca948cd1ea7faddf3d55481d6d19c2f335",
+  "sig": "9dGvhE30PPayEyuBtd/Pi+XBJ+RXcDGM1Pf5Fu8dgco/cYhijz2dcw60lhzufHCcXpIMA1q/gsU3NIHHLjqDBg==",
   "notes": [
-    "❓ Trivia: plató de concurso de TV con botones de colores y chispa en la respuesta correcta",
-    "🗳️ Votación: plató de debate rojo vs azul y destellos con los votos de regalo",
-    "⚔️ Batalla: arena con barras de energía y choque de chispas entre equipos",
-    "🥊 PK: fondo rosa vs azul, VS dorado y chispas en medio de la barra",
-    "⭐ Puntos: marco dorado, medalla de nivel y premio en moneda dorada con su cajita de regalo",
-    "⏰ Subathon: reloj de paletas que giran al cambiar cada número",
-    "🐣 Mascota: ahora vive en su hábitat con cielo, nubes, pasto y flores",
-    "🧸 Muñecos: figuras con volumen 3D y zapatitos, bajan en paracaídas y levantan polvo"
+    "🔔 Alertas: marco de luz con color por tipo, estallido al entrar y lluvia de monedas, corazones o estrellas",
+    "💬 Chat: burbujas de vidrio con el color de cada viewer; los regalos salen dorados",
+    "🎯 Meta: tubo de vidrio con líquido que burbujea y estrellas que se encienden",
+    "🏆 Top: salón de la fama con corona 3D y filas que se deslizan al subir de puesto",
+    "⭐ Destacado: marco arcoíris y comillas doradas 3D",
+    "🎬 Créditos: estilo película con la foto de cada donador",
+    "⚡ Acciones: cartel con marco dorado y estallido",
+    "🗣️ Voz: el oso habla con globo de diálogo y ecualizador",
+    "❤️ Corazón: corazoncitos 3D que vuelan con cada regalo"
   ],
   "fecha": "2026-12-10"
 }
