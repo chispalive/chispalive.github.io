@@ -1,13 +1,10 @@
 {
-  "version": "2.49.5",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.5.zip",
-  "sha256": "25bcacf11e7dc2e067dc3b750a7bef4cb0c7d1fb673422a809e02d2ec87473e1",
-  "sig": "TMoh1Qff6ZyCqphGxxEKhzokl3/BSg/Aa+N3QjWo/6lgKTz/a85Qc93NgZkNyLL3kScvm17GM+yA9ppDxDGrDw==",
+  "version": "2.49.7",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.7.zip",
+  "sha256": "021ddda65a74609eb0256c0d3ead159c01d9fd6f8eafeb661c20486045769c41",
+  "sig": "UY/SKXWMKvzZqT6p9ehDhaF7dufFQyDJwbtYsfI03lYFK4FoilWygrQ1xeyynskxpAm3PCC7lldml4Pa0Oe2Aw==",
   "notes": [
-    "🫙 Frasco: 7 diseños nuevos para elegir: Vidrio real, Cerdito, Chicles, Copa, Olla de oro, Cohete y Huevo sorpresa, cada uno con su animación",
-    "🚀 Al cumplir la meta: el cohete despega, el cerdito salta, la olla suelta monedas y el huevo se rompe",
-    "🎁 Sorteo: caja de regalo 3D que salta con cada participante y se abre para mostrar al ganador",
-    "🎱 Bingo: bolitas 3D en la jaula y en las bolas que salen"
+    "🛠️ Arreglado: a veces, justo después de abrir el panel o actualizar, al elegir un estilo o modelo el panel se trababa y no dejaba cambiar nada"
   ],
   "fecha": "2026-12-10"
 }
