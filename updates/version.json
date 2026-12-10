@@ -1,10 +1,17 @@
 {
-  "version": "2.49.7",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.7.zip",
-  "sha256": "021ddda65a74609eb0256c0d3ead159c01d9fd6f8eafeb661c20486045769c41",
-  "sig": "UY/SKXWMKvzZqT6p9ehDhaF7dufFQyDJwbtYsfI03lYFK4FoilWygrQ1xeyynskxpAm3PCC7lldml4Pa0Oe2Aw==",
+  "version": "2.49.8",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.8.zip",
+  "sha256": "b452d1d5e7a7e2ad55aa7118b71c019410a80229f20bb5a1f4447adc4eed9bd3",
+  "sig": "LvgYRcMJlqyoVh5g3TgMWyZXDoUiKJTszyyl6a1nZ9GO1nTmZZ/1SFAefd6I/F15sPNSIedXH4bGgdTSs2l3Cg==",
   "notes": [
-    "🛠️ Arreglado: a veces, justo después de abrir el panel o actualizar, al elegir un estilo o modelo el panel se trababa y no dejaba cambiar nada"
+    "❓ Trivia: plató de concurso de TV con botones de colores y chispa en la respuesta correcta",
+    "🗳️ Votación: plató de debate rojo vs azul y destellos con los votos de regalo",
+    "⚔️ Batalla: arena con barras de energía y choque de chispas entre equipos",
+    "🥊 PK: fondo rosa vs azul, VS dorado y chispas en medio de la barra",
+    "⭐ Puntos: marco dorado, medalla de nivel y premio en moneda dorada con su cajita de regalo",
+    "⏰ Subathon: reloj de paletas que giran al cambiar cada número",
+    "🐣 Mascota: ahora vive en su hábitat con cielo, nubes, pasto y flores",
+    "🧸 Muñecos: figuras con volumen 3D y zapatitos, bajan en paracaídas y levantan polvo"
   ],
   "fecha": "2026-12-10"
 }
