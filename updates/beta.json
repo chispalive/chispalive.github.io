@@ -1,12 +1,13 @@
 {
-  "version": "2.49.4",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.4.zip",
-  "sha256": "bfc2c17a16ea76df649a0f637aa82c6ea05ff953a316839cd3844a6c8709d3e7",
-  "sig": "dq62Zl7y6bcmaQeaMKf7j5gy3JxQq8W4Rj34A4jl+JsG4IPppJlUh2LxzvOyPyctP0cgHQWgp779HlEN46hUDg==",
+  "version": "2.49.5",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.5.zip",
+  "sha256": "25bcacf11e7dc2e067dc3b750a7bef4cb0c7d1fb673422a809e02d2ec87473e1",
+  "sig": "TMoh1Qff6ZyCqphGxxEKhzokl3/BSg/Aa+N3QjWo/6lgKTz/a85Qc93NgZkNyLL3kScvm17GM+yA9ppDxDGrDw==",
   "notes": [
-    "🎲 Lucky Roll: dado 3D más realista, con esquinas redondas, brillo y puntos hundidos",
-    "🥇 Diseño Oro: dado de metal dorado con puntos de perla",
-    "💥 Al caer hace una onda en el piso"
+    "🫙 Frasco: 7 diseños nuevos para elegir: Vidrio real, Cerdito, Chicles, Copa, Olla de oro, Cohete y Huevo sorpresa, cada uno con su animación",
+    "🚀 Al cumplir la meta: el cohete despega, el cerdito salta, la olla suelta monedas y el huevo se rompe",
+    "🎁 Sorteo: caja de regalo 3D que salta con cada participante y se abre para mostrar al ganador",
+    "🎱 Bingo: bolitas 3D en la jaula y en las bolas que salen"
   ],
   "fecha": "2026-12-10"
 }
