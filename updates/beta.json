@@ -1,15 +1,10 @@
 {
-  "version": "2.49.6",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.6.zip",
-  "sha256": "0f51cc7e6b35be4d9a9dc36e25303d43d0c8e90bb34409a5a24defb1699cc1d8",
-  "sig": "pSzDw3RRqLVDfmLJ4Kln1eK9f7PImK7LyKSR3si9AFj+xP2vjvn4gBnbwB1xFKFQw7rn2QhsdsKGqg8zOqOtBQ==",
+  "version": "2.49.7",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.7.zip",
+  "sha256": "021ddda65a74609eb0256c0d3ead159c01d9fd6f8eafeb661c20486045769c41",
+  "sig": "UY/SKXWMKvzZqT6p9ehDhaF7dufFQyDJwbtYsfI03lYFK4FoilWygrQ1xeyynskxpAm3PCC7lldml4Pa0Oe2Aw==",
   "notes": [
-    "🔨 Subasta: 5 modelos para elegir en Diseño → Modelo: Clásico, Casa de subastas, Lujo, Neón y Show de TV",
-    "💎 Subasta: recuadro de \"Puja más alta\" y martillo que golpea con cada puja",
-    "🐉 Jefe: dragón realista en una arena, con chispas y golpes críticos",
-    "💣 Bomba: bomba 3D con mecha encendida y explosión con humo",
-    "🔤 Adivina: fichas de madera con letras grabadas",
-    "👑 Spin Royale: fondo de arena y ruleta en rueda de feria dorada"
+    "🛠️ Arreglado: a veces, justo después de abrir el panel o actualizar, al elegir un estilo o modelo el panel se trababa y no dejaba cambiar nada"
   ],
   "fecha": "2026-12-10"
 }
