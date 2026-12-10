@@ -1,11 +1,13 @@
 {
-  "version": "2.48.8",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.48.8.zip",
-  "sha256": "54df3b7f6dfc01b6d9ce0fb2d4afc81c9488d68499bb7108912bf6e1e2846316",
-  "sig": "ZcQgSK5U9K/+KIVnlDF/2f9pJa27kNe2Kb3eDDXIjUZUbu/Fw8KDcE42CrwWTjFasNarUimT5OyiF1KpRuoqDA==",
+  "version": "2.49.5",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.5.zip",
+  "sha256": "25bcacf11e7dc2e067dc3b750a7bef4cb0c7d1fb673422a809e02d2ec87473e1",
+  "sig": "TMoh1Qff6ZyCqphGxxEKhzokl3/BSg/Aa+N3QjWo/6lgKTz/a85Qc93NgZkNyLL3kScvm17GM+yA9ppDxDGrDw==",
   "notes": [
-    "⚠️ Los juegos de suerte (Ruleta, Lucky Roll, Spin Royale, Sorteo, Bingo y Tragamonedas) ahora te avisan qué no prometer para no tener problemas con TikTok",
-    "📜 Nueva ventana \"Reglas de TikTok\": qué se puede y qué no con los juegos de regalos (en Ajustes y en la guía ❓)"
+    "🫙 Frasco: 7 diseños nuevos para elegir: Vidrio real, Cerdito, Chicles, Copa, Olla de oro, Cohete y Huevo sorpresa, cada uno con su animación",
+    "🚀 Al cumplir la meta: el cohete despega, el cerdito salta, la olla suelta monedas y el huevo se rompe",
+    "🎁 Sorteo: caja de regalo 3D que salta con cada participante y se abre para mostrar al ganador",
+    "🎱 Bingo: bolitas 3D en la jaula y en las bolas que salen"
   ],
-  "fecha": "2026-12-09"
+  "fecha": "2026-12-10"
 }
