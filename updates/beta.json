@@ -1,14 +1,12 @@
 {
-  "version": "2.49.3",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.3.zip",
-  "sha256": "10c2b2cdd711d9e981c9d47c1dc0d2f178505a63607579f196bb30e80301b20e",
-  "sig": "ht7p7N1Wiqd4U7M65ms2Hc45MCB+wP9SYYR+TLPyTEQj65/n07TFK+N8s7/cRmchTFtdqoTOl1EDFlHMDiqAAw==",
+  "version": "2.49.4",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.4.zip",
+  "sha256": "bfc2c17a16ea76df649a0f637aa82c6ea05ff953a316839cd3844a6c8709d3e7",
+  "sig": "dq62Zl7y6bcmaQeaMKf7j5gy3JxQq8W4Rj34A4jl+JsG4IPppJlUh2LxzvOyPyctP0cgHQWgp779HlEN46hUDg==",
   "notes": [
-    "🎣 Pesca: pescadores con caña en la orilla, todos los peces ilustrados y tarjetas grandes en las pescas épicas",
-    "⚔️ Guerra de muñequitos: muñequitos más grandes y detallados, chispazos, humo, fantasmitas y corona para el ganador",
-    "🎡 Ruleta: rueda de feria con focos y pedestal de madera",
-    "✊ Piedra, papel o tijera: manos 3D en vez de emojis",
-    "🗼 Torre: ladrillos 3D, escenario con cielo y ciudad que cambia al subir, nuevo diseño Cristal y chispas al caer"
+    "🎲 Lucky Roll: dado 3D más realista, con esquinas redondas, brillo y puntos hundidos",
+    "🥇 Diseño Oro: dado de metal dorado con puntos de perla",
+    "💥 Al caer hace una onda en el piso"
   ],
   "fecha": "2026-12-10"
 }
