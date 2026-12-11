@@ -1,17 +1,13 @@
 {
-  "version": "2.50.2",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.2.zip",
-  "sha256": "34cc564a1943b355afeebb3515cbdc0c0adafbf5902477d938c77714412aa700",
-  "sig": "YsR2r34uDUi21YRCyYN67hb14XdHOsDLfAvi6cACxSTEAjXGGJr6dpzkxb0Kur0fc2YgaoulaPfakCcHCsbvCQ==",
+  "version": "2.50.3",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.3.zip",
+  "sha256": "0db7804d6e15582a78bc1e456fc8f4d431ffae45b061e62a642e3868e56b3df6",
+  "sig": "hzN9tgGCsWnX14O5U0XvJBJjMMrNAxDfmB8m2QsE9A3DcYR7Dk0tNex7ra3AqsQSbrBXjhQSaPckF5gt4mMZCQ==",
   "notes": [
-    "🎃 Halloween: baba morada que gotea, luces, telaraña y una araña colgando; calabazas 3D con cada regalo",
-    "🌸 Anime: rama de sakura con flores encima de cada juego",
-    "🎆 Año Nuevo: guirnalda dorada, estrellas que brillan y bola disco",
-    "🌊 Océano: ola encima, burbujas y estrella de mar",
-    "🔥 Infierno: llamas reales encima de cada juego",
-    "🌌 Galaxia: planeta con anillo y estrellas",
-    "👑 Rey Dorado: corona de oro, cadena y diamantes; monedas y gemas 3D",
-    "💘 San Valentín: corazones que laten y moño rojo"
+    "🕵️ Encuentra al impostor: sale una grilla de muñequitos iguales y uno es distinto; el chat escribe su número",
+    "📈 La grilla crece cada 3 rondas y la diferencia es cada vez más difícil (color, ojo, antena, boca, tamaño, manchita…)",
+    "💡 Pistas con regalo, likes o solas: primero la fila y después la zona exacta",
+    "🏆 Más rápido = más puntos, con podio de mejores detectives al final"
   ],
   "fecha": "2026-12-11"
 }
