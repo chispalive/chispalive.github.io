@@ -1,11 +1,11 @@
 {
-  "version": "2.50.0",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.0.zip",
-  "sha256": "0fef4494c19b23c2e78482654d8fbe3d2f73b8505782d8f7d76297a4a2b8734f",
-  "sig": "kLeWrAqU+EftSaUQRoq+ywQxIEeIsME3Vb+lPoJi+gXCjKuOSv2MoE2wdZPZOayBTUECtuTHsnONS6/z+vp2BQ==",
+  "version": "2.50.1",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.1.zip",
+  "sha256": "cad538d5cdc5b9b87c52aec1f8c0ba5374b618805d3f87f8390bc0a1db233ad3",
+  "sig": "sDg4UMoW/1eletF8MFxmKCmadwGVDJnL/Dgqat8fZmTqCxUvZ8Vv96vYRTtSCKL2jqc4ZQFrH6eSXkl+3LdxBg==",
   "notes": [
-    "🥚 Frasco: el Huevo sorpresa ahora es un huevo de cristal real sobre una base dorada con joyas",
-    "🖼️ Panel: portadas nuevas de cada juego con su diseño renovado"
+    "🎄 Diseño de Navidad renovado: nieve gruesa encima de cada juego, luces de colores que parpadean, acebo y esferas navideñas 3D con cada regalo",
+    "🐻 El oso te explica cada juego la primera vez que lo abres (y con el botón ¿Cómo se juega?)"
   ],
-  "fecha": "2026-12-10"
+  "fecha": "2026-12-11"
 }
