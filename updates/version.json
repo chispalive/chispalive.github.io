@@ -1,18 +1,17 @@
 {
-  "version": "2.49.9",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.49.9.zip",
-  "sha256": "8d10fa057a02884663514d9361f289ca948cd1ea7faddf3d55481d6d19c2f335",
-  "sig": "9dGvhE30PPayEyuBtd/Pi+XBJ+RXcDGM1Pf5Fu8dgco/cYhijz2dcw60lhzufHCcXpIMA1q/gsU3NIHHLjqDBg==",
+  "version": "2.50.2",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.2.zip",
+  "sha256": "34cc564a1943b355afeebb3515cbdc0c0adafbf5902477d938c77714412aa700",
+  "sig": "YsR2r34uDUi21YRCyYN67hb14XdHOsDLfAvi6cACxSTEAjXGGJr6dpzkxb0Kur0fc2YgaoulaPfakCcHCsbvCQ==",
   "notes": [
-    "🔔 Alertas: marco de luz con color por tipo, estallido al entrar y lluvia de monedas, corazones o estrellas",
-    "💬 Chat: burbujas de vidrio con el color de cada viewer; los regalos salen dorados",
-    "🎯 Meta: tubo de vidrio con líquido que burbujea y estrellas que se encienden",
-    "🏆 Top: salón de la fama con corona 3D y filas que se deslizan al subir de puesto",
-    "⭐ Destacado: marco arcoíris y comillas doradas 3D",
-    "🎬 Créditos: estilo película con la foto de cada donador",
-    "⚡ Acciones: cartel con marco dorado y estallido",
-    "🗣️ Voz: el oso habla con globo de diálogo y ecualizador",
-    "❤️ Corazón: corazoncitos 3D que vuelan con cada regalo"
+    "🎃 Halloween: baba morada que gotea, luces, telaraña y una araña colgando; calabazas 3D con cada regalo",
+    "🌸 Anime: rama de sakura con flores encima de cada juego",
+    "🎆 Año Nuevo: guirnalda dorada, estrellas que brillan y bola disco",
+    "🌊 Océano: ola encima, burbujas y estrella de mar",
+    "🔥 Infierno: llamas reales encima de cada juego",
+    "🌌 Galaxia: planeta con anillo y estrellas",
+    "👑 Rey Dorado: corona de oro, cadena y diamantes; monedas y gemas 3D",
+    "💘 San Valentín: corazones que laten y moño rojo"
   ],
-  "fecha": "2026-12-10"
+  "fecha": "2026-12-11"
 }
