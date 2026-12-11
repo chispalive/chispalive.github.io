@@ -1,11 +1,17 @@
 {
-  "version": "2.50.1",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.1.zip",
-  "sha256": "cad538d5cdc5b9b87c52aec1f8c0ba5374b618805d3f87f8390bc0a1db233ad3",
-  "sig": "sDg4UMoW/1eletF8MFxmKCmadwGVDJnL/Dgqat8fZmTqCxUvZ8Vv96vYRTtSCKL2jqc4ZQFrH6eSXkl+3LdxBg==",
+  "version": "2.50.2",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.2.zip",
+  "sha256": "34cc564a1943b355afeebb3515cbdc0c0adafbf5902477d938c77714412aa700",
+  "sig": "YsR2r34uDUi21YRCyYN67hb14XdHOsDLfAvi6cACxSTEAjXGGJr6dpzkxb0Kur0fc2YgaoulaPfakCcHCsbvCQ==",
   "notes": [
-    "🎄 Diseño de Navidad renovado: nieve gruesa encima de cada juego, luces de colores que parpadean, acebo y esferas navideñas 3D con cada regalo",
-    "🐻 El oso te explica cada juego la primera vez que lo abres (y con el botón ¿Cómo se juega?)"
+    "🎃 Halloween: baba morada que gotea, luces, telaraña y una araña colgando; calabazas 3D con cada regalo",
+    "🌸 Anime: rama de sakura con flores encima de cada juego",
+    "🎆 Año Nuevo: guirnalda dorada, estrellas que brillan y bola disco",
+    "🌊 Océano: ola encima, burbujas y estrella de mar",
+    "🔥 Infierno: llamas reales encima de cada juego",
+    "🌌 Galaxia: planeta con anillo y estrellas",
+    "👑 Rey Dorado: corona de oro, cadena y diamantes; monedas y gemas 3D",
+    "💘 San Valentín: corazones que laten y moño rojo"
   ],
   "fecha": "2026-12-11"
 }
