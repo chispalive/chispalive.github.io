@@ -1,17 +1,11 @@
 {
-  "version": "2.50.2",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.2.zip",
-  "sha256": "34cc564a1943b355afeebb3515cbdc0c0adafbf5902477d938c77714412aa700",
-  "sig": "YsR2r34uDUi21YRCyYN67hb14XdHOsDLfAvi6cACxSTEAjXGGJr6dpzkxb0Kur0fc2YgaoulaPfakCcHCsbvCQ==",
+  "version": "2.50.4",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.4.zip",
+  "sha256": "6316c76ec98628828959ad7ecca30b944b953f3a57c3b3e632e3817bf5a73166",
+  "sig": "mxbsBGD4AssgmzuvqM9PBEsI24AAk50XF1X6eqttsCFX40VpdwGqSa1mVsAsQPpQokTqIqo7b8/p2ZPJ8izTDA==",
   "notes": [
-    "🎃 Halloween: baba morada que gotea, luces, telaraña y una araña colgando; calabazas 3D con cada regalo",
-    "🌸 Anime: rama de sakura con flores encima de cada juego",
-    "🎆 Año Nuevo: guirnalda dorada, estrellas que brillan y bola disco",
-    "🌊 Océano: ola encima, burbujas y estrella de mar",
-    "🔥 Infierno: llamas reales encima de cada juego",
-    "🌌 Galaxia: planeta con anillo y estrellas",
-    "👑 Rey Dorado: corona de oro, cadena y diamantes; monedas y gemas 3D",
-    "💘 San Valentín: corazones que laten y moño rojo"
+    "👹 Rey Gólem, 💀 Rey Calavera, 🟢 Slime, 🐙 Kraken, 🤖 Mecha X-9 y 👻 Fantasmón ahora son 3D como el dragón",
+    "✨ Se ven mucho más detallados en Derrota al jefe y en el selector de monstruos"
   ],
   "fecha": "2026-12-11"
 }
