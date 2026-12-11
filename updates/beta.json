@@ -1,13 +1,11 @@
 {
-  "version": "2.50.3",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.3.zip",
-  "sha256": "0db7804d6e15582a78bc1e456fc8f4d431ffae45b061e62a642e3868e56b3df6",
-  "sig": "hzN9tgGCsWnX14O5U0XvJBJjMMrNAxDfmB8m2QsE9A3DcYR7Dk0tNex7ra3AqsQSbrBXjhQSaPckF5gt4mMZCQ==",
+  "version": "2.50.4",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.4.zip",
+  "sha256": "6316c76ec98628828959ad7ecca30b944b953f3a57c3b3e632e3817bf5a73166",
+  "sig": "mxbsBGD4AssgmzuvqM9PBEsI24AAk50XF1X6eqttsCFX40VpdwGqSa1mVsAsQPpQokTqIqo7b8/p2ZPJ8izTDA==",
   "notes": [
-    "🕵️ Encuentra al impostor: sale una grilla de muñequitos iguales y uno es distinto; el chat escribe su número",
-    "📈 La grilla crece cada 3 rondas y la diferencia es cada vez más difícil (color, ojo, antena, boca, tamaño, manchita…)",
-    "💡 Pistas con regalo, likes o solas: primero la fila y después la zona exacta",
-    "🏆 Más rápido = más puntos, con podio de mejores detectives al final"
+    "👹 Rey Gólem, 💀 Rey Calavera, 🟢 Slime, 🐙 Kraken, 🤖 Mecha X-9 y 👻 Fantasmón ahora son 3D como el dragón",
+    "✨ Se ven mucho más detallados en Derrota al jefe y en el selector de monstruos"
   ],
   "fecha": "2026-12-11"
 }
