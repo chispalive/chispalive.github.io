@@ -1,10 +1,10 @@
 {
-  "version": "2.50.8",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.8.zip",
-  "sha256": "b306f87cfc9d174adcef1071a077dac6e8e20b12c52351c2bb527ec99467492a",
-  "sig": "Kb9fIarKjVRS6hPnL+sqrV/5NAeBzsNy3pjr6NKPj6euYYVc3jqr4d00r5v7plfbEY0kN4s/YebJAZGRlswuBg==",
+  "version": "2.50.9",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.9.zip",
+  "sha256": "6a99fb32c806796a9c20f8f8fef8ff40435cd75fa7d65ad7dd9c1640634cb319",
+  "sig": "29PutkoaspMbE+8dOAhsVFCxdchpSHL+jWMsejZ4BkqYgKpVx8PEy33ztb86LXwrRuIDUK7CSJO/oorAb9unBg==",
   "notes": [
-    "🐻 Guerra de Muñequitos y Torre de regalos también estrenan portada con el oso"
+    "🐻 Carrera y Encuentra al impostor estrenan portada con el oso"
   ],
   "fecha": "2026-12-12"
 }
