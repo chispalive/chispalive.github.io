@@ -1,13 +1,12 @@
 {
-  "version": "2.50.5",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.5.zip",
-  "sha256": "7dfa4f851e91a7d6942626c069e4f307a230f1d532ebac09e6e2079d709b85e0",
-  "sig": "anw8XJWpYUxgh6LAXPrxPS9ayl/tbqZ7hRFggQgMe/F534GoFkJKU/UJg2Bx2/JodzZjnpfyk3640uigd0CXDA==",
+  "version": "2.50.6",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.6.zip",
+  "sha256": "449fc32375df436df7b7ac1adb70cdef619845a7c1a31d1d08fbf3ea5e82d5aa",
+  "sig": "fbMkK70ZktrK6jcNxMNP27ejISdFJea/kkMfMacIR3ZeWq2GZvwVbNGKhfSdn15w9WfJ2lid/jVyq/ye+dc6Ag==",
   "notes": [
-    "🏎️ Nueva carrera de autos 3D: Fórmula 1, deportivo, camioneta monster, taxi de rally, escarabajo y súper auto",
-    "🏁 Diseño Circuito: asfalto, bordes rojo y blanco, meta a cuadros y estadio de fondo",
-    "💨 Los autos vibran y echan humo; con turbo sale fuego",
-    "🔁 Un botón cambia entre carrera de autos y de animales"
+    "📱 Live vertical: en una fuente 1080 × 1920 los overlays se agrandan solos para que se lean en el teléfono",
+    "🎯 Se centran y dejan libres la barra de arriba y los botones de la derecha de TikTok",
+    "⚙️ En Mi estilo eliges Automático, Siempre o Nunca"
   ],
   "fecha": "2026-12-12"
 }
