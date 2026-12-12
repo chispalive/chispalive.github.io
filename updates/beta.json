@@ -1,11 +1,13 @@
 {
-  "version": "2.50.4",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.4.zip",
-  "sha256": "6316c76ec98628828959ad7ecca30b944b953f3a57c3b3e632e3817bf5a73166",
-  "sig": "mxbsBGD4AssgmzuvqM9PBEsI24AAk50XF1X6eqttsCFX40VpdwGqSa1mVsAsQPpQokTqIqo7b8/p2ZPJ8izTDA==",
+  "version": "2.50.5",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.5.zip",
+  "sha256": "7dfa4f851e91a7d6942626c069e4f307a230f1d532ebac09e6e2079d709b85e0",
+  "sig": "anw8XJWpYUxgh6LAXPrxPS9ayl/tbqZ7hRFggQgMe/F534GoFkJKU/UJg2Bx2/JodzZjnpfyk3640uigd0CXDA==",
   "notes": [
-    "👹 Rey Gólem, 💀 Rey Calavera, 🟢 Slime, 🐙 Kraken, 🤖 Mecha X-9 y 👻 Fantasmón ahora son 3D como el dragón",
-    "✨ Se ven mucho más detallados en Derrota al jefe y en el selector de monstruos"
+    "🏎️ Nueva carrera de autos 3D: Fórmula 1, deportivo, camioneta monster, taxi de rally, escarabajo y súper auto",
+    "🏁 Diseño Circuito: asfalto, bordes rojo y blanco, meta a cuadros y estadio de fondo",
+    "💨 Los autos vibran y echan humo; con turbo sale fuego",
+    "🔁 Un botón cambia entre carrera de autos y de animales"
   ],
-  "fecha": "2026-12-11"
+  "fecha": "2026-12-12"
 }
