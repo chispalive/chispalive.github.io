@@ -1,10 +1,11 @@
 {
-  "version": "2.50.9",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.9.zip",
-  "sha256": "6a99fb32c806796a9c20f8f8fef8ff40435cd75fa7d65ad7dd9c1640634cb319",
-  "sig": "29PutkoaspMbE+8dOAhsVFCxdchpSHL+jWMsejZ4BkqYgKpVx8PEy33ztb86LXwrRuIDUK7CSJO/oorAb9unBg==",
+  "version": "2.50.10",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.10.zip",
+  "sha256": "4c230eff81e5a779ec3b35e25763a05686af293b174a551495b5b0dbffa94fb4",
+  "sig": "lrOfASSTFc0tH3toydH+kNaJ6ZhgvUTLBCHz07oRh7L6YYTVHjg41/WShcpvXTULYn9/9nYk7tjDPh1vz3mtAg==",
   "notes": [
-    "🐻 Carrera y Encuentra al impostor estrenan portada con el oso"
+    "🔧 El aviso de actualización ahora muestra bien la lista de novedades",
+    "📦 Las descargas de actualización ya no fallan si sale otra versión justo después"
   ],
   "fecha": "2026-12-12"
 }
