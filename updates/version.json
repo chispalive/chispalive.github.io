@@ -1,12 +1,10 @@
 {
-  "version": "2.50.6",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.6.zip",
-  "sha256": "449fc32375df436df7b7ac1adb70cdef619845a7c1a31d1d08fbf3ea5e82d5aa",
-  "sig": "fbMkK70ZktrK6jcNxMNP27ejISdFJea/kkMfMacIR3ZeWq2GZvwVbNGKhfSdn15w9WfJ2lid/jVyq/ye+dc6Ag==",
+  "version": "2.50.7",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.7.zip",
+  "sha256": "36f1be3d3efbfcc33a7f57d91313cd6fbb5ce6c2f8554c7d17627a3f3241bd1f",
+  "sig": "3n/j6NN/WeHhXgPGmbKb+/I46ehvj9fyyo2difEZQqqGadseByHk4iQErYQ58cQ2s3Lk+G0gx4tEPOjMVMblCQ==",
   "notes": [
-    "📱 Live vertical: en una fuente 1080 × 1920 los overlays se agrandan solos para que se lean en el teléfono",
-    "🎯 Se centran y dejan libres la barra de arriba y los botones de la derecha de TikTok",
-    "⚙️ En Mi estilo eliges Automático, Siempre o Nunca"
+    "🐻 9 juegos estrenan portada con el oso de ChispaLive: Ruleta, Penales, Batalla, Corazón, Jefe, Subasta, Trivia, Pesca y Royale"
   ],
   "fecha": "2026-12-12"
 }
