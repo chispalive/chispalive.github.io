@@ -1,10 +1,10 @@
 {
-  "version": "2.50.7",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.7.zip",
-  "sha256": "36f1be3d3efbfcc33a7f57d91313cd6fbb5ce6c2f8554c7d17627a3f3241bd1f",
-  "sig": "3n/j6NN/WeHhXgPGmbKb+/I46ehvj9fyyo2difEZQqqGadseByHk4iQErYQ58cQ2s3Lk+G0gx4tEPOjMVMblCQ==",
+  "version": "2.50.8",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.8.zip",
+  "sha256": "b306f87cfc9d174adcef1071a077dac6e8e20b12c52351c2bb527ec99467492a",
+  "sig": "Kb9fIarKjVRS6hPnL+sqrV/5NAeBzsNy3pjr6NKPj6euYYVc3jqr4d00r5v7plfbEY0kN4s/YebJAZGRlswuBg==",
   "notes": [
-    "🐻 9 juegos estrenan portada con el oso de ChispaLive: Ruleta, Penales, Batalla, Corazón, Jefe, Subasta, Trivia, Pesca y Royale"
+    "🐻 Guerra de Muñequitos y Torre de regalos también estrenan portada con el oso"
   ],
   "fecha": "2026-12-12"
 }
