@@ -1,10 +1,10 @@
 {
-  "version": "2.51.3",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.3.zip",
-  "sha256": "b80aaf855751b552685c6c577fe007d5f9494ce2148b00beeb5abfee8c664478",
-  "sig": "B7iYgZoZ1Y9e3tnZ38qSdR33S8hQI+DjgJWotBWNU2waV4TclY5pTB4QBKqjSjdYsq6T0UU5Yh5EgHqVisjCDw==",
+  "version": "2.51.4",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.4.zip",
+  "sha256": "ede356bb6f17e97f6dc2ae3ae18396b71d01496010ac98403feba39290e2c637",
+  "sig": "AFBB5oTtKCHnJ6et0BCZz9mOCgdL8xDF3SS1xoF7h+UYULYgcE/SV++rjx77xOzFj1x+Xpgv7fJAOvfduwh+Ag==",
   "notes": [
-    "🎄 Vista previa de Navidad con canje de Estrellas, cofre dorado y compra de Chispas por Yape (por ahora solo para el dueño)"
+    "🔧 Las ventanas de comprar, canjear y abrir cofres ahora salen donde estás mirando"
   ],
   "fecha": "2026-12-14"
 }
