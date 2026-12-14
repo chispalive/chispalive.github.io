@@ -1,10 +1,10 @@
 {
-  "version": "2.51.4",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.4.zip",
-  "sha256": "ede356bb6f17e97f6dc2ae3ae18396b71d01496010ac98403feba39290e2c637",
-  "sig": "AFBB5oTtKCHnJ6et0BCZz9mOCgdL8xDF3SS1xoF7h+UYULYgcE/SV++rjx77xOzFj1x+Xpgv7fJAOvfduwh+Ag==",
+  "version": "2.51.5",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.5.zip",
+  "sha256": "58e4e506cb1a21ee4be63655dfb6dfe6c2ad0e779395c4ae0248b17015247fad",
+  "sig": "vi+tJB7c4uWh1LGAccRBkGzLz2lJKqtu+GcoU0DCmjQgzQmpQtpHhn3CWdDomILdoybR2jMvFZFuvTipwd+GCg==",
   "notes": [
-    "🔧 Las ventanas de comprar, canjear y abrir cofres ahora salen donde estás mirando"
+    "🎄 Vista previa de Navidad con premios por Yape, Plin, Binance y PayPal, comprobante para reclamar y compra de Chispas con USDT (por ahora solo para el dueño)"
   ],
   "fecha": "2026-12-14"
 }
