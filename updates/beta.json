@@ -1,11 +1,16 @@
 {
-  "version": "2.50.10",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.50.10.zip",
-  "sha256": "4c230eff81e5a779ec3b35e25763a05686af293b174a551495b5b0dbffa94fb4",
-  "sig": "lrOfASSTFc0tH3toydH+kNaJ6ZhgvUTLBCHz07oRh7L6YYTVHjg41/WShcpvXTULYn9/9nYk7tjDPh1vz3mtAg==",
+  "version": "2.51.0",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.0.zip",
+  "sha256": "90f21a0977e93d82e3c789717437e0182f01575cb3cebecc46c1964ae5504215",
+  "sig": "ViFfBKhpGDtAquiDRf3c2FPYeQA9Tt4dbNJ2H1tFu2WPNaDgiACnhqG7SPG4wv1uaI+y+I+3U+9uxrcLcZh9Cg==",
   "notes": [
-    "🔧 El aviso de actualización ahora muestra bien la lista de novedades",
-    "📦 Las descargas de actualización ya no fallan si sale otra versión justo después"
+    "🎨 Nuevo juego Pinta la pantalla: cada regalo lanza pintura y el lienzo se llena de colores",
+    "🕹️ 3 modos: Colores vs colores, Chat vs conserje y Mancha libre (si la pared queda limpia 10 s, gana el personaje)",
+    "🧽 14 personajes que limpian la pared, con reacciones, festejo y control con flechas o desde el celular",
+    "🎬 Animaciones por regalo: balde, rodillo, bomba, pistola, camión, avioneta, fuegos artificiales y lluvia de globos",
+    "😈 Los villanos disparan, manejan el camión y vuelan la avioneta",
+    "❤️ La Rosa pinta corazones, el GG estrellas y el TikTok notas musicales",
+    "🎞️ Repetición al final y la obra de arte del live se guarda sola en la pestaña Obras"
   ],
-  "fecha": "2026-12-12"
+  "fecha": "2026-12-14"
 }
