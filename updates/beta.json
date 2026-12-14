@@ -1,11 +1,10 @@
 {
-  "version": "2.51.2",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.2.zip",
-  "sha256": "9fd873edd13da257e93c65ce01831cbfc36cc34ad73a4af696b8cc807276d5f6",
-  "sig": "5F1/ILfnAQBvTe5/jPjCMWzUm3OYUUaR3mxkKIjROO1l3Lf0AYyYJaBNJ6qI7Wc0ZWYEhK3rxUg43GTX1bKMBQ==",
+  "version": "2.51.3",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.3.zip",
+  "sha256": "b80aaf855751b552685c6c577fe007d5f9494ce2148b00beeb5abfee8c664478",
+  "sig": "B7iYgZoZ1Y9e3tnZ38qSdR33S8hQI+DjgJWotBWNU2waV4TclY5pTB4QBKqjSjdYsq6T0UU5Yh5EgHqVisjCDw==",
   "notes": [
-    "🎄 Vista previa de la temporada de Navidad (por ahora solo para el dueño)",
-    "🐻 Portadas nuevas de Bomba caliente, Batido loco y Pinta la pantalla"
+    "🎄 Vista previa de Navidad con canje de Estrellas, cofre dorado y compra de Chispas por Yape (por ahora solo para el dueño)"
   ],
   "fecha": "2026-12-14"
 }
