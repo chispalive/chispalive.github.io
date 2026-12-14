@@ -1,16 +1,10 @@
 {
-  "version": "2.51.0",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.0.zip",
-  "sha256": "90f21a0977e93d82e3c789717437e0182f01575cb3cebecc46c1964ae5504215",
-  "sig": "ViFfBKhpGDtAquiDRf3c2FPYeQA9Tt4dbNJ2H1tFu2WPNaDgiACnhqG7SPG4wv1uaI+y+I+3U+9uxrcLcZh9Cg==",
+  "version": "2.51.1",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.1.zip",
+  "sha256": "a0da023d5f0a359daad50b0fc968b1cc764dc094ff1a941c7ac203f9c236caa2",
+  "sig": "1kbUStcN2C3I/GkZ7AMRV2hYksOpywhdi1ZsGKVPzSc5JJ3f77+dlT4kdabl7bqrZ0dwj0cqIXO2g/C4kK3UDg==",
   "notes": [
-    "🎨 Nuevo juego Pinta la pantalla: cada regalo lanza pintura y el lienzo se llena de colores",
-    "🕹️ 3 modos: Colores vs colores, Chat vs conserje y Mancha libre (si la pared queda limpia 10 s, gana el personaje)",
-    "🧽 14 personajes que limpian la pared, con reacciones, festejo y control con flechas o desde el celular",
-    "🎬 Animaciones por regalo: balde, rodillo, bomba, pistola, camión, avioneta, fuegos artificiales y lluvia de globos",
-    "😈 Los villanos disparan, manejan el camión y vuelan la avioneta",
-    "❤️ La Rosa pinta corazones, el GG estrellas y el TikTok notas musicales",
-    "🎞️ Repetición al final y la obra de arte del live se guarda sola en la pestaña Obras"
+    "🐻 Bomba caliente, Batido loco y Pinta la pantalla estrenan portada con el oso"
   ],
   "fecha": "2026-12-14"
 }
