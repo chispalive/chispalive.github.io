@@ -1,10 +1,11 @@
 {
-  "version": "2.51.6",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.6.zip",
-  "sha256": "df3bf8b83a547c9410884d08a707cb090f6c292835cd4ecc4672a5efc6bd3dd2",
-  "sig": "TP0EmbPxR6w6PUU3eQ49855ZNSt9Noq5OxZFIYE7Cum5NiLaO/xS+BkombGtgBTAtUByO5dZtdMrwvAWl924Dg==",
+  "version": "2.51.7",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.7.zip",
+  "sha256": "0479e035d9062cff1fc86156844968a329bcb2b4ad04de1d8841934e15edecf7",
+  "sig": "tZUiXmSGI4v/6H4BPZ+Sj2+N9/jtFbiQSOJLvywOokN+lM3G2H2vtgdGooXpvbKvLcNrss73ZWE8tM3zG4bsCw==",
   "notes": [
-    "🎄 Vista previa de Navidad con tarjetas de Google Play, Steam, PlayStation, Xbox y PayPal (por ahora solo para el dueño)"
+    "💳 Compra Chispas con tarjeta o PayPal: pegas tu clave en ✨ Chispas y cofres y se suman solas",
+    "🎄 La vista de Navidad abre el pago con tarjeta (por ahora solo para el dueño)"
   ],
-  "fecha": "2026-12-14"
+  "fecha": "2026-12-15"
 }
