@@ -1,11 +1,12 @@
 {
-  "version": "2.51.7",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.7.zip",
-  "sha256": "0479e035d9062cff1fc86156844968a329bcb2b4ad04de1d8841934e15edecf7",
-  "sig": "tZUiXmSGI4v/6H4BPZ+Sj2+N9/jtFbiQSOJLvywOokN+lM3G2H2vtgdGooXpvbKvLcNrss73ZWE8tM3zG4bsCw==",
+  "version": "2.51.8",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.8.zip",
+  "sha256": "e718411582b2375ab42d8d90bda0eda2c467be08ba3f268cf2460af0af281c0f",
+  "sig": "I/BLNjNcuz5g9TiGi0c0VCI+Mw1QOXwrWjt8JkWf9h3LO6DM1KKD1mqV837loGz/QKH5yWyZ8nYIMSeVC8WaAA==",
   "notes": [
-    "💳 Compra Chispas con tarjeta o PayPal: pegas tu clave en ✨ Chispas y cofres y se suman solas",
-    "🎄 La vista de Navidad abre el pago con tarjeta (por ahora solo para el dueño)"
+    "🎯 Los retos de Navidad se cumplen solo con tus lives de verdad y se reclaman con su sello",
+    "📅 Calendario del 15 al 31 de diciembre: una puerta por día",
+    "🎁 Cofres con suspenso, rayos por rareza y sonidos navideños (por ahora solo para el dueño)"
   ],
   "fecha": "2026-12-15"
 }
