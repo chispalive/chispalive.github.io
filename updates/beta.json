@@ -1,11 +1,14 @@
 {
-  "version": "2.51.9",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.9.zip",
-  "sha256": "68adee1c5e1234f7bf33185fe6df9390f3abe68f331dd526e26b02f750ed3218",
-  "sig": "Jm1IG8nGAMamejiMjYkXyJdKEw1XtD83/JWCzB1XACLId7hyJ0R72tYe/+KzF5w+ZwZfNoQqhfM2o+qAqjIlDQ==",
+  "version": "2.51.10",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.10.zip",
+  "sha256": "eb99467557cc4bdcc8786f688f3606da1b7a752274f5f2c9daec16de8bb71b77",
+  "sig": "JsJxA95Bc7t8GPAgs0gO1b9Yn8HpMBIX1SEoQ00bK0pkZziBBX3sewsExN5+IxQ+SI1YWMEVJ+hiebMGnexwAA==",
   "notes": [
-    "🎁 Lo raro de los cofres navideños sale mucho menos",
-    "🎅 El legendario garantizado del Cofre de Santa ahora es cada 16 cofres"
+    "🎁 Los cofres de Navidad ya se abren con tus Chispas y entregan el premio al instante",
+    "🛷 Trineo, Oso Santa, alertas navideñas y diseños quedan listos para usar al ganarlos",
+    "🔁 Si te sale algo que ya tienes, te devolvemos Chispas",
+    "🔥 El Cofre de Santa te muestra cuántos faltan para el legendario seguro",
+    "🎙️ Nuevo ¡Jo jo jo! con voz real de Santa"
   ],
   "fecha": "2026-12-15"
 }
