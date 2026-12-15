@@ -1,12 +1,11 @@
 {
-  "version": "2.51.8",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.8.zip",
-  "sha256": "e718411582b2375ab42d8d90bda0eda2c467be08ba3f268cf2460af0af281c0f",
-  "sig": "I/BLNjNcuz5g9TiGi0c0VCI+Mw1QOXwrWjt8JkWf9h3LO6DM1KKD1mqV837loGz/QKH5yWyZ8nYIMSeVC8WaAA==",
+  "version": "2.51.9",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.9.zip",
+  "sha256": "68adee1c5e1234f7bf33185fe6df9390f3abe68f331dd526e26b02f750ed3218",
+  "sig": "Jm1IG8nGAMamejiMjYkXyJdKEw1XtD83/JWCzB1XACLId7hyJ0R72tYe/+KzF5w+ZwZfNoQqhfM2o+qAqjIlDQ==",
   "notes": [
-    "🎯 Los retos de Navidad se cumplen solo con tus lives de verdad y se reclaman con su sello",
-    "📅 Calendario del 15 al 31 de diciembre: una puerta por día",
-    "🎁 Cofres con suspenso, rayos por rareza y sonidos navideños (por ahora solo para el dueño)"
+    "🎁 Lo raro de los cofres navideños sale mucho menos",
+    "🎅 El legendario garantizado del Cofre de Santa ahora es cada 16 cofres"
   ],
   "fecha": "2026-12-15"
 }
