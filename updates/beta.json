@@ -1,12 +1,12 @@
 {
-  "version": "2.51.12",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.12.zip",
-  "sha256": "c5badd57c2cb1286daedcc555ddca77a48e4e989d916b381ddbcf52ebd1eae3d",
-  "sig": "MIANgI2bMRlaT03oQK3t0UJd1wOK2ut8sLUn86zdel10zg+6TC34ePgnIAVLqMOlfMEueV9zpVdIvrArl/mWDQ==",
+  "version": "2.51.13",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.13.zip",
+  "sha256": "63b3d544cd8b160a53407604f2f9f70986cb68e4a0d681845004fd52be9fc4c1",
+  "sig": "iU7MlUf7byF5kj9/kyGcB7h0mRbIUfl5Ly3JrcxLMXAxLpvzxUX1h/4uw7IC1tgJnJYVWNy6wLOOFAAa7cdmAw==",
   "notes": [
     "🔄 Si una dirección falla, ChispaLive busca las actualizaciones por otra de respaldo",
-    "⏱️ Ya no se queda colgado buscando: tiene tiempo límite",
     "⚠️ Si no puede revisar, te avisa claro en vez de decir que estás al día",
+    "🧹 Limpia los archivos viejos de actualizaciones sin hacer esperar al abrir",
     "🕒 Revisa solo cada 3 horas si la app queda abierta"
   ],
   "fecha": "2026-12-16"
