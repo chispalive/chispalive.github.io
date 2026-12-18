@@ -1,11 +1,16 @@
 {
-  "version": "2.51.14",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.14.zip",
-  "sha256": "cf66df50970d835249349697897e202f02a637a666c8adf10ad8b9bc67e14e52",
-  "sig": "w24tYrBPikG6L5FtFcRz8qJrkFdV1lWVaSk1G45TEmpqBXqosebPh69VgtmbPxGHFJUXH80PaAGH1yngd7HdDw==",
+  "version": "2.51.15",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.15.zip",
+  "sha256": "27fb4d85eafbbfef06aedcbdfa10f062d66169fec4076d462f4b99042c87693d",
+  "sig": "XWlqrVR8vTAozT7YXozcmZ+EXvFWKTgqk2JAIpcl8FzLUatzZdeT//O9wJfJ2HqFyvESZZOXuYsJo3RYCnbZAg==",
   "notes": [
-    "🐞 Al recargar o cerrar el panel ya no se anotan errores que no son reales",
-    "🛡️ El panel es más estable si se recarga mientras llegan datos"
+    "🎭 8 familias de personajes: chispitas, gatitos, robots, fantasmitas, pingüinos, monstruitos, frutitas y dinos",
+    "🔥 Rachas: si ganas rondas seguidas sumas puntos extra",
+    "💥 Ronda bonus x2 con un regalo grande",
+    "👥 Rondas con 2 impostores y una ronda final con grilla gigante y puntos x2",
+    "🔦 Pista con linterna, lupa al ganar y ranking de detectives en vivo",
+    "🎚️ Dificultad de un toque: Fácil, Normal o Difícil",
+    "🔊 6 sonidos nuevos"
   ],
-  "fecha": "2026-12-16"
+  "fecha": "2026-12-18"
 }
