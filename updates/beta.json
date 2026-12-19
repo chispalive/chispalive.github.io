@@ -1,16 +1,12 @@
 {
-  "version": "2.51.15",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.15.zip",
-  "sha256": "27fb4d85eafbbfef06aedcbdfa10f062d66169fec4076d462f4b99042c87693d",
-  "sig": "XWlqrVR8vTAozT7YXozcmZ+EXvFWKTgqk2JAIpcl8FzLUatzZdeT//O9wJfJ2HqFyvESZZOXuYsJo3RYCnbZAg==",
+  "version": "2.51.16",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.16.zip",
+  "sha256": "3c6101af99776b3aea141fb26976b48dcf466ccc225f61da35852364439f4944",
+  "sig": "7/T4W1TnVGGkOC7c0jsNFbDtc/e1dAAX7rq86Amch0Dc81UOC74HvBahmOf3/jyzvAK3aA8uJqpCs6gvxD6CDw==",
   "notes": [
-    "🎭 8 familias de personajes: chispitas, gatitos, robots, fantasmitas, pingüinos, monstruitos, frutitas y dinos",
-    "🔥 Rachas: si ganas rondas seguidas sumas puntos extra",
-    "💥 Ronda bonus x2 con un regalo grande",
-    "👥 Rondas con 2 impostores y una ronda final con grilla gigante y puntos x2",
-    "🔦 Pista con linterna, lupa al ganar y ranking de detectives en vivo",
-    "🎚️ Dificultad de un toque: Fácil, Normal o Difícil",
-    "🔊 6 sonidos nuevos"
+    "🎄 Nueva sección Navidad en el panel, abierta para todos hasta el 31 de diciembre",
+    "🎁 Gran sorteo gratis el 25: junta boletos y manda tu código por Discord hasta el 24",
+    "📅 Calendario de regalos, 12 retos navideños, cofres de Navidad y canje de tarjetas con Estrellas"
   ],
-  "fecha": "2026-12-18"
+  "fecha": "2026-12-19"
 }
