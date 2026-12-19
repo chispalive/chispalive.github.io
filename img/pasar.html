@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>pasar</title><body style="background:#111;color:#fff;font:16px sans-serif">Pasando imagen…
+<script>
+(async () => {
+  const u = new URLSearchParams(location.search).get('f') || 'icono-discord-navidad.png';
+  const b = await fetch(u).then(r => r.blob());
+  const fr = new FileReader();
+  fr.onload = () => { (window.opener || window.parent).postMessage({ chispaImg: fr.result, name: u }, 'https://discord.com'); document.body.textContent = 'Listo, ya puedes cerrar'; setTimeout(() => window.close(), 1500); };
+  fr.readAsDataURL(b);
+})();
+</script>
