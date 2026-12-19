@@ -1,12 +1,12 @@
 {
-  "version": "2.51.17",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.17.zip",
-  "sha256": "e31559bfce8ff604b7f48e0e56f2bc597c76c232fb6eb9835d3d6cccfa76199d",
-  "sig": "VoPZeN6hmthlUPp6BF6cepF0hkY8xWcw1/XljVSfrZDHMGgDMG/WWJ1seOQqwHM2L3/xAFHo1NwfD2BqGsACDA==",
+  "version": "2.51.18",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.18.zip",
+  "sha256": "db4330f452d41bbc6ce3b016a88fabdc8cb3cd28c610108f0099310810688315",
+  "sig": "041amKKRPzi9goLhINyIVUCD8oX/VPcALIzxvwZTZylfkZPi0RiyVbcbRx22YXuAaiBgdkbtaEjTrdKdIfNKAg==",
   "notes": [
-    "🐞 Los errores se reportan solos para arreglarlos más rápido (sin tus datos ni tu usuario)",
-    "⚙️ En Ajustes puedes apagar el envío anónimo cuando quieras",
-    "🔧 Mejoras internas de estabilidad"
+    "🛡️ Si algo intenta borrar varios canjes o acciones de golpe, ChispaLive no lo guarda",
+    "💾 Copias de seguridad cada hora y una por día de las últimas 2 semanas",
+    "🐞 Los errores se reportan solos para arreglarlos más rápido (puedes apagarlo en Ajustes)"
   ],
   "fecha": "2026-12-19"
 }
