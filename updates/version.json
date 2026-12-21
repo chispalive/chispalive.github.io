@@ -1,12 +1,13 @@
 {
-  "version": "2.51.18",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.18.zip",
-  "sha256": "db4330f452d41bbc6ce3b016a88fabdc8cb3cd28c610108f0099310810688315",
-  "sig": "041amKKRPzi9goLhINyIVUCD8oX/VPcALIzxvwZTZylfkZPi0RiyVbcbRx22YXuAaiBgdkbtaEjTrdKdIfNKAg==",
+  "version": "2.51.19",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.19.zip",
+  "sha256": "bf708ded92ea56c5ab5b8e5ab7f0106b38ba281dcd3757a03fb67579108199a2",
+  "sig": "SA26FNZRAwUPT1nI7VO6muedzwsA0RUcDfHyDY4vBN5FoJJktWbtVWMZZI0FaLDB+jdKp6xhLR7GCvPQgEElAA==",
   "notes": [
-    "🛡️ Si algo intenta borrar varios canjes o acciones de golpe, ChispaLive no lo guarda",
-    "💾 Copias de seguridad cada hora y una por día de las últimas 2 semanas",
-    "🐞 Los errores se reportan solos para arreglarlos más rápido (puedes apagarlo en Ajustes)"
+    "🛟 Modo seguro: si ChispaLive se cierra al abrir, vuelve solo a tu última copia buena",
+    "📣 Avisos del equipo de ChispaLive arriba del panel (sorteos, novedades)",
+    "🎁 Ahora podemos regalarte días directo a tu ChispaLive",
+    "🔧 Las actualizaciones llegan de forma más segura"
   ],
-  "fecha": "2026-12-19"
+  "fecha": "2026-12-21"
 }
