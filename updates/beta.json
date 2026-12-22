@@ -1,14 +1,13 @@
 {
-  "version": "2.51.21",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.21.zip",
-  "sha256": "5fa93f5c48cb2bf48fc34e3bfa25250da6bc00aacc3502319a6c0f98519e8d06",
-  "sig": "hTU38BtaSyBGPkQ73ofxHYNZj6t2/yg8uafEeWG3PcmeFTiiNNh57Znm/fh8GyeHzzQUSw2ExPb0ttA4/v3LBQ==",
+  "version": "2.51.22",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.22.zip",
+  "sha256": "43a5e576753510e5af5baf0e3c99677a6b4841f18d39c7fcf536a814df3be6cf",
+  "sig": "phpR+dv8saP7GpRoY3QW6pGWld2/MqngQ0vEhwVuMjt2jsZvifjimzPjkp3Mf8ScuSE0aOFPlQ99w/+QJUxABg==",
   "notes": [
-    "🧱 Lucky Roll: crea varios Lucky Blocks con ＋ Nuevo, cada uno con su propio regalo, sus premios y su %",
-    "🎁 Si te mandan una Rosa se abre su Lucky Block, si mandan un Doughnut se abre el suyo: todos funcionan a la vez en el mismo overlay",
-    "1️⃣ Cada regalo abre su Lucky Block una vez: un Doughnut = 1 giro (no 30) y un combo x5 = 5 giros",
-    "📦 Cada Lucky Block tiene su nombre, su estilo de caja y su texto de \"Sigue intentando\"",
-    "▶ Botón para probar cada Lucky Block y el historial dice en cuál ganaron"
+    "📋 Lucky Roll: tabla \"¿Qué abre cada regalo?\" fija en una esquina del live, con el % de cada Lucky Block",
+    "✨ La fila del regalo se ilumina cuando alguien lo manda",
+    "🛡️ Más estable: una configuración dañada de Lucky Roll ya no puede trabar los regalos de los demás juegos",
+    "🛡️ Revisión completa: live de prueba con miles de regalos, los 34 juegos y widgets con todos sus botones, sin errores"
   ],
   "fecha": "2026-12-22"
 }
