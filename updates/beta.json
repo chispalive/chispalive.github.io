@@ -1,13 +1,10 @@
 {
-  "version": "2.51.22",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.22.zip",
-  "sha256": "43a5e576753510e5af5baf0e3c99677a6b4841f18d39c7fcf536a814df3be6cf",
-  "sig": "phpR+dv8saP7GpRoY3QW6pGWld2/MqngQ0vEhwVuMjt2jsZvifjimzPjkp3Mf8ScuSE0aOFPlQ99w/+QJUxABg==",
+  "version": "2.51.23",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.23.zip",
+  "sha256": "0baa9ae5eac22078ce105160118bea25ee1cce4e5619f20ce931427ddc6264fb",
+  "sig": "Q7ZuUrQVglSCDCKCJ7gMdRbJ6vvQ9WQToo0Bygj8ogcbZrJmQfFZaOyf//CNJFTokUvbrF7lCbnwvwbfTMzvDg==",
   "notes": [
-    "📋 Lucky Roll: tabla \"¿Qué abre cada regalo?\" fija en una esquina del live, con el % de cada Lucky Block",
-    "✨ La fila del regalo se ilumina cuando alguien lo manda",
-    "🛡️ Más estable: una configuración dañada de Lucky Roll ya no puede trabar los regalos de los demás juegos",
-    "🛡️ Revisión completa: live de prueba con miles de regalos, los 34 juegos y widgets con todos sus botones, sin errores"
+    "📋 La tabla \"¿Qué abre cada regalo?\" ahora es más grande y clara: cada regalo en su tarjeta, el Lucky Block en grande y el % de ganar en un botón de color"
   ],
   "fecha": "2026-12-22"
 }
