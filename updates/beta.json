@@ -1,10 +1,10 @@
 {
-  "version": "2.51.23",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.23.zip",
-  "sha256": "0baa9ae5eac22078ce105160118bea25ee1cce4e5619f20ce931427ddc6264fb",
-  "sig": "Q7ZuUrQVglSCDCKCJ7gMdRbJ6vvQ9WQToo0Bygj8ogcbZrJmQfFZaOyf//CNJFTokUvbrF7lCbnwvwbfTMzvDg==",
+  "version": "2.51.24",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.24.zip",
+  "sha256": "16f00f445ed36bddf82d0046828e2f03be67eaaf20548b66a5aa4898db986341",
+  "sig": "Wr7516QyoFHL4ab8DvhVnQ5jm5Wo7MMdoVQ9JqsxRINal3ga/8G5lnDvjx2gt2HHqtm9PGvmRLoWUvmNrRnoCQ==",
   "notes": [
-    "📋 La tabla \"¿Qué abre cada regalo?\" ahora es más grande y clara: cada regalo en su tarjeta, el Lucky Block en grande y el % de ganar en un botón de color"
+    "🐻 En modo Cofre, la ayuda \"¿Cómo se juega?\" de Lucky Roll ahora explica los cofres, los Lucky Blocks y la tabla (antes hablaba del dado)"
   ],
   "fecha": "2026-12-22"
 }
