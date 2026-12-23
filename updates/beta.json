@@ -1,15 +1,18 @@
 {
-  "version": "2.51.26",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.26.zip",
-  "sha256": "8241b2f772099f00d6b470213f8998c73451b2866475435053abe196a96b19a2",
-  "sig": "yNSF5mwUW43k3MJYtKtAEVl49eNLIRYJDbZ9o6wur1MmxkoGRtLzZH8urbZXH/RlUL8r3xvodc4qyiT8N+nSDA==",
+  "version": "2.51.27",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.27.zip",
+  "sha256": "0e4f6b0f044585b01e34f5debc3a5f7f39b3c9b0f2d04be97cdc511f90ae45f0",
+  "sig": "H1LiWCTE5kmh/xOMQaEqdEE5uWtZpU6MKZfBg3N0l+hBBKo1hN3dPw2ibeneHWah3V5EQ9iPh/gGnLdOtVICBg==",
   "notes": [
-    "🛡️ Compartir código más seguro: un código ya no puede meter nada raro en tus overlays, tiene tamaño máximo y avisa si no se guardó",
-    "💾 Pegar varios códigos ya no borra tu respaldo: se guardan los 3 últimos \"Antes del código\"",
-    "🚀 Empezar mi live se aplica una sola vez por conexión y avisa si la plantilla ya no existe",
-    "⚡ Fans VIP y Fan del mes más rápidos en lives grandes; el anillo dorado sale en todos los overlays",
-    "⚡ El modo ligero también apaga los efectos de los diseños de la Tienda",
-    "🌎 Textos nuevos traducidos al inglés"
+    "🔒 Ninguna página de internet puede conectarse a tu ChispaLive ni cerrarlo",
+    "🔒 Tu contraseña de OBS y tu clave de firmas ya no se envían a los overlays ni al celular",
+    "🔒 La licencia queda sellada a tu PC y la prueba gratis ya no se reinicia borrando o editando archivos",
+    "📱 El celular controla tus juegos, pero ya no puede tocar la licencia, las ventas, borrar resúmenes ni actualizar",
+    "🔁 Si TikTok se reconecta, los regalos ya no se cuentan dos veces; los totales se reinician al empezar otro live",
+    "⚡ Lives grandes más livianos: la fila de alertas y los giros del Lucky tienen tope, y el ranking se calcula menos veces",
+    "🔄 Actualizar es más seguro: si la PC se apaga a la mitad vuelve sola a la versión anterior, y la descarga ya no se queda trabada",
+    "🏆 Subasta: si hay empate gana quien llegó primero a ese monto",
+    "🌎 Muchos textos de los juegos ahora salen en inglés"
   ],
   "fecha": "2026-12-23"
 }
