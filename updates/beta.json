@@ -1,14 +1,15 @@
 {
-  "version": "2.51.25",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.25.zip",
-  "sha256": "4a2f222c02409b55574ad780534e6e970059f8e0d6ed75f8181f0b4389da97bc",
-  "sig": "8lQTfuqatkNbOBLqJuwnZ8vMHpwgW/7vfbJ6M7OehQAgbThRMoQjeSVKr5UAs3rPhST3RmH53L6tr+F7cHkdAA==",
+  "version": "2.51.26",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.26.zip",
+  "sha256": "8241b2f772099f00d6b470213f8998c73451b2866475435053abe196a96b19a2",
+  "sig": "yNSF5mwUW43k3MJYtKtAEVl49eNLIRYJDbZ9o6wur1MmxkoGRtLzZH8urbZXH/RlUL8r3xvodc4qyiT8N+nSDA==",
   "notes": [
-    "👑 Bienvenida VIP: cuando entra uno de tus top fans sale su foto en grande con corona, confeti y fanfarria (Alertas → 👑 Fans VIP)",
-    "🏅 Fan del mes: el que más regaló el mes pasado tiene su aviso al entrar y un anillo dorado en todos los juegos",
-    "⚡ Modo ligero para PC lenta: quita desenfoques, brillos y partículas de los overlays (Estilo)",
-    "📤 Compartir código: pasa la configuración de un juego a otro streamer con un código, y 📥 pégalo para usarla",
-    "🚀 Empezar mi live: al conectar también prende tus juegos favoritos y cambia la escena de OBS"
+    "🛡️ Compartir código más seguro: un código ya no puede meter nada raro en tus overlays, tiene tamaño máximo y avisa si no se guardó",
+    "💾 Pegar varios códigos ya no borra tu respaldo: se guardan los 3 últimos \"Antes del código\"",
+    "🚀 Empezar mi live se aplica una sola vez por conexión y avisa si la plantilla ya no existe",
+    "⚡ Fans VIP y Fan del mes más rápidos en lives grandes; el anillo dorado sale en todos los overlays",
+    "⚡ El modo ligero también apaga los efectos de los diseños de la Tienda",
+    "🌎 Textos nuevos traducidos al inglés"
   ],
-  "fecha": "2026-12-22"
+  "fecha": "2026-12-23"
 }
