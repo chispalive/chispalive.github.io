@@ -1,10 +1,14 @@
 {
-  "version": "2.51.24",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.24.zip",
-  "sha256": "16f00f445ed36bddf82d0046828e2f03be67eaaf20548b66a5aa4898db986341",
-  "sig": "Wr7516QyoFHL4ab8DvhVnQ5jm5Wo7MMdoVQ9JqsxRINal3ga/8G5lnDvjx2gt2HHqtm9PGvmRLoWUvmNrRnoCQ==",
+  "version": "2.51.30",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.30.zip",
+  "sha256": "c4e89a388a8369218b850f9efdd7fdf79e88b107ecb8044afd4b5539556ebd50",
+  "sig": "50K7VcvUNfofAu18LkM9SZVBknFHQ7sgtEmQAf5VhhFpa3NnKNDb29NgNSFRaK0fX0bFujKreZXsy2mazKW+Dg==",
   "notes": [
-    "🐻 En modo Cofre, la ayuda \"¿Cómo se juega?\" de Lucky Roll ahora explica los cofres, los Lucky Blocks y la tabla (antes hablaba del dado)"
+    "✨ Tu saldo de Chispas y lo que ganaste en cofres ahora se guardan en el servidor de ChispaLive: no se pierden y nadie los puede copiar ni inflar",
+    "🎁 Los premios de los cofres los sortea el servidor, con las mismas probabilidades de siempre",
+    "🔑 Tu PC tiene su propia llave para hablar con el servidor: aunque alguien sepa tu código de PC, no puede usar tus Chispas",
+    "🌐 Si tu plan vence (o estás en la prueba gratis), ChispaLive se confirma por internet cada pocas horas. Los planes de por vida, una vez por semana",
+    "⚡ El panel se aligera: todas las vistas previas se apagan al salir de cada sección, también en Tienda, Estilo y Navidad"
   ],
-  "fecha": "2026-12-22"
+  "fecha": "2026-12-24"
 }
