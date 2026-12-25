@@ -1,14 +1,12 @@
 {
-  "version": "2.51.30",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.30.zip",
-  "sha256": "c4e89a388a8369218b850f9efdd7fdf79e88b107ecb8044afd4b5539556ebd50",
-  "sig": "50K7VcvUNfofAu18LkM9SZVBknFHQ7sgtEmQAf5VhhFpa3NnKNDb29NgNSFRaK0fX0bFujKreZXsy2mazKW+Dg==",
+  "version": "2.51.31",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.31.zip",
+  "sha256": "284261f8a4069098ff207fbf502cfb0de3e09d79d0fc3c809d2a1a99f297ca0d",
+  "sig": "XgpnwArtFEhFZEabbXqkZZIAAuU4+OSf7LC0Xat+jJ+lzQC3w1paf+WKLwZsUZTqQ4uKRl1njr/ejvcFAf9/Aw==",
   "notes": [
-    "✨ Tu saldo de Chispas y lo que ganaste en cofres ahora se guardan en el servidor de ChispaLive: no se pierden y nadie los puede copiar ni inflar",
-    "🎁 Los premios de los cofres los sortea el servidor, con las mismas probabilidades de siempre",
-    "🔑 Tu PC tiene su propia llave para hablar con el servidor: aunque alguien sepa tu código de PC, no puede usar tus Chispas",
-    "🌐 Si tu plan vence (o estás en la prueba gratis), ChispaLive se confirma por internet cada pocas horas. Los planes de por vida, una vez por semana",
-    "⚡ El panel se aligera: todas las vistas previas se apagan al salir de cada sección, también en Tienda, Estilo y Navidad"
+    "🔒 El código de ChispaLive ahora es mucho más difícil de leer o modificar, para que nadie pueda hacer copias piratas fácilmente",
+    "💳 Las compras con tarjeta se vuelven a confirmar con Gumroad cada pocos días: si una compra se reembolsa, su licencia se anula sola",
+    "✅ Todo funciona igual que en la 2.51.30"
   ],
-  "fecha": "2026-12-24"
+  "fecha": "2026-12-25"
 }
