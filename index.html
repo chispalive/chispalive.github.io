@@ -1308,7 +1308,7 @@ const STORE = { basico: 'https://chispalive.gumroad.com/l/basico', pro: 'https:/
   document.querySelectorAll('a[download]').forEach(a => a.addEventListener('click', e => { const r = a.getBoundingClientRect(); boomFx(r.left + r.width / 2, r.top + r.height / 2); }));
   // ---------- cuenta regresiva del sorteo de Navidad ----------
   (() => {
-    const el = $('xcd'); if (!el) return; const T = Date.parse('2026-12-25T00:00:00-05:00');
+    const el = $('xcd'); if (!el) return; const T = Date.parse('2027-01-01T20:00:00-05:00');
     const tick = () => { const ms = T - Date.now(); if (ms <= 0) { el.hidden = true; return; } const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
       el.hidden = false; el.textContent = LANG === 'en' ? `Giveaway in ${d}d ${h}h ${m}m` : `Sorteo en ${d}d ${h}h ${m}m`; };
     window.__cdPaint = tick; tick(); setInterval(tick, 30000);
