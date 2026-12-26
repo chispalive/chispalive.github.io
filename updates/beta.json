@@ -1,18 +1,12 @@
 {
-  "version": "2.51.27",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.27.zip",
-  "sha256": "0e4f6b0f044585b01e34f5debc3a5f7f39b3c9b0f2d04be97cdc511f90ae45f0",
-  "sig": "H1LiWCTE5kmh/xOMQaEqdEE5uWtZpU6MKZfBg3N0l+hBBKo1hN3dPw2ibeneHWah3V5EQ9iPh/gGnLdOtVICBg==",
+  "version": "2.51.32",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.32.zip",
+  "sha256": "fab6e9cda41bc2f3ad1e6237ceb18e685c365fbc904ebee4dcc13564d7383c5a",
+  "sig": "LmhfhK622WuQ0kvi7g9Esis3rBJgdU9D/IuZRMOGNYszSJYuHgSqYc2FpQIL+oVOuquJPaYiQVABOgoy/BvdAg==",
   "notes": [
-    "🔒 Ninguna página de internet puede conectarse a tu ChispaLive ni cerrarlo",
-    "🔒 Tu contraseña de OBS y tu clave de firmas ya no se envían a los overlays ni al celular",
-    "🔒 La licencia queda sellada a tu PC y la prueba gratis ya no se reinicia borrando o editando archivos",
-    "📱 El celular controla tus juegos, pero ya no puede tocar la licencia, las ventas, borrar resúmenes ni actualizar",
-    "🔁 Si TikTok se reconecta, los regalos ya no se cuentan dos veces; los totales se reinician al empezar otro live",
-    "⚡ Lives grandes más livianos: la fila de alertas y los giros del Lucky tienen tope, y el ranking se calcula menos veces",
-    "🔄 Actualizar es más seguro: si la PC se apaga a la mitad vuelve sola a la versión anterior, y la descarga ya no se queda trabada",
-    "🏆 Subasta: si hay empate gana quien llegó primero a ese monto",
-    "🌎 Muchos textos de los juegos ahora salen en inglés"
+    "🎟️ Ahora puedes mandar tu código del sorteo por Discord hasta el 31 de diciembre a las 11:59 p.m.",
+    "🎡 La ruleta en vivo es el 1 de enero a las 8 p.m.",
+    "✅ Todo lo demás funciona igual que en la 2.51.31"
   ],
-  "fecha": "2026-12-23"
+  "fecha": "2026-12-26"
 }
