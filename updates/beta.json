@@ -1,13 +1,14 @@
 {
-  "version": "2.51.34",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.34.zip",
-  "sha256": "13f7b20502daf07b1b0ae3ebc6cbcf88dcec0eefaa92d01b9edd53fcd6771700",
-  "sig": "ui+9M8CEeUD9EfEwklpZGH5phfIK+q6kremebDahg/GihuV4IebsKOpbOuzthD5lL9UMUMsbBitByRGd4B3WAw==",
+  "version": "2.51.35",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.35.zip",
+  "sha256": "42c507f04a13c3e5cabf80d521a84d4f06ecae64371fd4250bd373362a6d8c27",
+  "sig": "TEKKi1oMD0+qfcc+lFnfHof15+eScx8787kCtf4Pb6Ih/neLsU9zRFKpIGREKIJduAeRckhhwZSIj9Sehs06Bw==",
   "notes": [
     "🐻 El oso te saluda, baila en Inicio, señala en las guías y salta cuando te conectas",
     "🎤 En la Voz del chat, el oso mueve la boca cuando la voz lee los mensajes",
     "🐢 Con el Modo ligero el oso se queda quieto en todas las pantallas, al momento de activarlo",
     "💡 Si tu laptop es de gama baja o se traba, la app te sugiere el Modo ligero para que tu live vaya fluido",
+    "⚡ El panel abre siempre a la primera, también en PCs lentas",
     "🎄 Incluye las fechas nuevas del sorteo: código hasta el 31 y ruleta el 1 de enero"
   ],
   "fecha": "2026-12-27"
