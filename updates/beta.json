@@ -1,12 +1,13 @@
 {
-  "version": "2.51.32",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.32.zip",
-  "sha256": "fab6e9cda41bc2f3ad1e6237ceb18e685c365fbc904ebee4dcc13564d7383c5a",
-  "sig": "LmhfhK622WuQ0kvi7g9Esis3rBJgdU9D/IuZRMOGNYszSJYuHgSqYc2FpQIL+oVOuquJPaYiQVABOgoy/BvdAg==",
+  "version": "2.51.33",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.33.zip",
+  "sha256": "6aabc06fb9573e2b295f4698a1864554e54b18fd9b3a4175722a0764be480f20",
+  "sig": "Zb+nuDAJ5e4ep8E/eCHeI6VMgJqITbShwifapiZC51Ij/hgmuuICoIGzruCT6VBsN9tFPjzFBdcZMBJTI+V5Bg==",
   "notes": [
-    "🎟️ Ahora puedes mandar tu código del sorteo por Discord hasta el 31 de diciembre a las 11:59 p.m.",
-    "🎡 La ruleta en vivo es el 1 de enero a las 8 p.m.",
-    "✅ Todo lo demás funciona igual que en la 2.51.31"
+    "🐻 El oso te saluda, baila en Inicio, señala en las guías y salta cuando te conectas",
+    "🎤 En la Voz del chat, el oso mueve la boca cuando la voz lee los mensajes",
+    "🐢 Con el Modo ligero el oso se queda quieto para no cargar tu PC",
+    "🎄 Incluye las fechas nuevas del sorteo: código hasta el 31 y ruleta el 1 de enero"
   ],
-  "fecha": "2026-12-26"
+  "fecha": "2026-12-27"
 }
