@@ -1,8 +1,8 @@
 {
-  "version": "2.51.36",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.36.zip",
-  "sha256": "0e29622a98ed2602bae3af4af8c47b3fe93af6b3a3829d1cfd4590393ae1009e",
-  "sig": "4iR9jZI2TkvdmaQEHubgkLr46kzQRL0nZPCEqOnedsSqZnl7hnmI9Gn2X/5lEEega4C9sAjoJIIfdTVzFgqHCg==",
+  "version": "2.51.37",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.37.zip",
+  "sha256": "0312fe5085e557a441ef0b29a3578caa527d78206daf7d67807c2984a81225d6",
+  "sig": "Gnis/bl9bPrlqZ3VmcYoCC9Ey1Q2rdcYYaiWan2nzhGdto8VfUL6nOwyAfys25CQ1JuLtwmcDR7MmeQ8/3PVBQ==",
   "notes": [
     "🐻 El oso te saluda, baila en Inicio, señala en las guías y salta cuando te conectas",
     "🎤 En la Voz del chat, el oso mueve la boca cuando la voz lee los mensajes",
