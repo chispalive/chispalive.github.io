@@ -1,14 +1,15 @@
 {
-  "version": "2.51.35",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.35.zip",
-  "sha256": "42c507f04a13c3e5cabf80d521a84d4f06ecae64371fd4250bd373362a6d8c27",
-  "sig": "TEKKi1oMD0+qfcc+lFnfHof15+eScx8787kCtf4Pb6Ih/neLsU9zRFKpIGREKIJduAeRckhhwZSIj9Sehs06Bw==",
+  "version": "2.51.36",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.36.zip",
+  "sha256": "0e29622a98ed2602bae3af4af8c47b3fe93af6b3a3829d1cfd4590393ae1009e",
+  "sig": "4iR9jZI2TkvdmaQEHubgkLr46kzQRL0nZPCEqOnedsSqZnl7hnmI9Gn2X/5lEEega4C9sAjoJIIfdTVzFgqHCg==",
   "notes": [
     "🐻 El oso te saluda, baila en Inicio, señala en las guías y salta cuando te conectas",
     "🎤 En la Voz del chat, el oso mueve la boca cuando la voz lee los mensajes",
-    "🐢 Con el Modo ligero el oso se queda quieto en todas las pantallas, al momento de activarlo",
+    "🐢 Con el Modo ligero el oso se queda quieto en todas las pantallas (también en la Voz del chat), al momento de activarlo",
     "💡 Si tu laptop es de gama baja o se traba, la app te sugiere el Modo ligero para que tu live vaya fluido",
     "⚡ El panel abre siempre a la primera, también en PCs lentas",
+    "📱 El control del celular se reconecta solo si reinicias ChispaLive",
     "🎄 Incluye las fechas nuevas del sorteo: código hasta el 31 y ruleta el 1 de enero"
   ],
   "fecha": "2026-12-27"
