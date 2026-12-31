@@ -1,8 +1,8 @@
 {
-  "version": "2.51.38",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.38.zip",
-  "sha256": "c76a82ace30b079953fb760548cb76008bbcae18f3dbef22ae6115b2d58f4d98",
-  "sig": "eBJJTk0cNgU7IOW+BSI+1Ow2Nx1NxQ2GyJ8C/YEhWG0arRC/t2B9zOesCbK6Owq3EG3SAhG5dWqt4m+uMppsCQ==",
+  "version": "2.51.39",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.39.zip",
+  "sha256": "3d31e0ca2ffd356f21556cf1bf74b3243051fb56b94228ce5c9e140f629febda",
+  "sig": "7FonW6b5saTxV1/wwsaNNTwQGE1jmoSAYEH+MKQDVu+oPBELSfNkMrP2NxT1kY43I+ydD28dh0nwt1Lyop04Ag==",
   "notes": [
     "📸 Las fotos de perfil de tus viewers ahora cargan siempre en el live (LIVE Studio y OBS), no solo en el panel: Spin Royale, Guerra de muñequitos y todos los juegos",
     "🙂 Si una foto no se puede cargar, sale una carita con su nombre en vez de un cuadro vacío",
