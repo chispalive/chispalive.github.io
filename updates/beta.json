@@ -1,14 +1,12 @@
 {
-  "version": "2.51.42",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.42.zip",
-  "sha256": "8f73562ac1d8c252ef46dd88c0bd66244dc29add70f30bf37559fd8f1b7756a1",
-  "sig": "s9OoVfrTyXAnBydIx07W3YO3f6OSkIXn8JqEw+VHhbUx2N1+tUL11FZGR0m+nUQxWl2QnZ47hx4DYvx8eE8hCg==",
+  "version": "2.51.43",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.43.zip",
+  "sha256": "f2abae7c2a080854a4c30904ddc18d1be53a6de26370a2593c61aacf8989ec22",
+  "sig": "K/9HtyJPwfCND4lX4d1ok0jZktrG0U+1MUmYKdbEcZX6ggGhoLJRs/PPLHV4hMYusjYGeHn6X2Uf/XiKqQdXAA==",
   "notes": [
-    "🕐 Si tu PC tuvo la fecha mal puesta (adelantada o atrasada) y la corriges, tu licencia y tu prueba gratis se arreglan solas al conectarte",
-    "🐢 Con el Modo ligero, los juegos dibujan a 30 cuadros por segundo: tu laptop trabaja mucho menos y los juegos se ven igual",
-    "🫙 Frasco y Pinta la pantalla van a su velocidad normal también con el Modo ligero",
-    "🎤 La Voz del chat ya no acumula memoria en lives largos",
-    "📋 La lista del plan Pro ahora muestra también Guerra de muñequitos, Impostor y Pinta la pantalla"
+    "🇺🇸 Si usas ChispaLive en inglés, ya sale todo traducido: ayudas de los juegos, Ajustes, avisos y la ventana de la licencia",
+    "📱 El control desde el celular ahora también sale en inglés cuando eliges ese idioma",
+    "🎨 Pinta la pantalla, Impostor, Licuadora y Fans: todos sus textos en inglés"
   ],
   "fecha": "2027-01-01"
 }
