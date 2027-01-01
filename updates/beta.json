@@ -1,12 +1,13 @@
 {
-  "version": "2.51.39",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.39.zip",
-  "sha256": "3d31e0ca2ffd356f21556cf1bf74b3243051fb56b94228ce5c9e140f629febda",
-  "sig": "7FonW6b5saTxV1/wwsaNNTwQGE1jmoSAYEH+MKQDVu+oPBELSfNkMrP2NxT1kY43I+ydD28dh0nwt1Lyop04Ag==",
+  "version": "2.51.40",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.40.zip",
+  "sha256": "9f9ca9e7e4c29b727229c0f1c22e5f7cb221f3085776a9cd375538029c099a67",
+  "sig": "zOQcYr3DlHV8c5k/iGDpD6jEPIgJeVqQPqnAEq4Uxz1zegAXIOjAkfqtywzbJnbHVLATt4s6W+iW63Z6CrxzCQ==",
   "notes": [
-    "📸 Las fotos de perfil de tus viewers ahora cargan siempre en el live (LIVE Studio y OBS), no solo en el panel: Spin Royale, Guerra de muñequitos y todos los juegos",
-    "🙂 Si una foto no se puede cargar, sale una carita con su nombre en vez de un cuadro vacío",
-    "✅ Todo lo demás funciona igual que en la 2.51.37"
+    "🕐 Si tu PC tuvo la fecha mal puesta y la corriges, tu licencia se arregla sola al conectarte (antes podía quedar bloqueada)",
+    "🐢 Con el Modo ligero, los juegos dibujan a 30 cuadros por segundo: tu laptop trabaja mucho menos y los juegos se ven igual",
+    "🎤 La Voz del chat ya no acumula memoria en lives largos",
+    "📋 La lista del plan Pro ahora muestra también Guerra de muñequitos, Impostor y Pinta la pantalla"
   ],
-  "fecha": "2026-12-31"
+  "fecha": "2027-01-01"
 }
