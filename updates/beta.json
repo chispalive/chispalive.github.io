@@ -1,11 +1,12 @@
 {
-  "version": "2.51.40",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.40.zip",
-  "sha256": "9f9ca9e7e4c29b727229c0f1c22e5f7cb221f3085776a9cd375538029c099a67",
-  "sig": "zOQcYr3DlHV8c5k/iGDpD6jEPIgJeVqQPqnAEq4Uxz1zegAXIOjAkfqtywzbJnbHVLATt4s6W+iW63Z6CrxzCQ==",
+  "version": "2.51.41",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.41.zip",
+  "sha256": "44f7cbe3e27c2d75129ab84e5209e5a382aa52c75205ac1eeb4649f941158dcf",
+  "sig": "v0cJfIrs0IZpBULLz6z6QuSBTBk4Mt6tzfkv2fpqsNXOBPU0eJxCb4AiXnGOzFHQFrT3kuE/wimYCEa/paV1DA==",
   "notes": [
-    "🕐 Si tu PC tuvo la fecha mal puesta y la corriges, tu licencia se arregla sola al conectarte (antes podía quedar bloqueada)",
+    "🕐 Si tu PC tuvo la fecha mal puesta (adelantada o atrasada) y la corriges, tu licencia y tu prueba gratis se arreglan solas al conectarte",
     "🐢 Con el Modo ligero, los juegos dibujan a 30 cuadros por segundo: tu laptop trabaja mucho menos y los juegos se ven igual",
+    "🫙 Frasco y Pinta la pantalla van a su velocidad normal también con el Modo ligero",
     "🎤 La Voz del chat ya no acumula memoria en lives largos",
     "📋 La lista del plan Pro ahora muestra también Guerra de muñequitos, Impostor y Pinta la pantalla"
   ],
