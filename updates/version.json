@@ -1,12 +1,12 @@
 {
-  "version": "2.51.39",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.39.zip",
-  "sha256": "3d31e0ca2ffd356f21556cf1bf74b3243051fb56b94228ce5c9e140f629febda",
-  "sig": "7FonW6b5saTxV1/wwsaNNTwQGE1jmoSAYEH+MKQDVu+oPBELSfNkMrP2NxT1kY43I+ydD28dh0nwt1Lyop04Ag==",
+  "version": "2.51.43",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.43.zip",
+  "sha256": "f2abae7c2a080854a4c30904ddc18d1be53a6de26370a2593c61aacf8989ec22",
+  "sig": "K/9HtyJPwfCND4lX4d1ok0jZktrG0U+1MUmYKdbEcZX6ggGhoLJRs/PPLHV4hMYusjYGeHn6X2Uf/XiKqQdXAA==",
   "notes": [
-    "📸 Las fotos de perfil de tus viewers ahora cargan siempre en el live (LIVE Studio y OBS), no solo en el panel: Spin Royale, Guerra de muñequitos y todos los juegos",
-    "🙂 Si una foto no se puede cargar, sale una carita con su nombre en vez de un cuadro vacío",
-    "✅ Todo lo demás funciona igual que en la 2.51.37"
+    "🇺🇸 Si usas ChispaLive en inglés, ya sale todo traducido: ayudas de los juegos, Ajustes, avisos y la ventana de la licencia",
+    "📱 El control desde el celular ahora también sale en inglés cuando eliges ese idioma",
+    "🎨 Pinta la pantalla, Impostor, Licuadora y Fans: todos sus textos en inglés"
   ],
   "fecha": "2027-01-01"
 }
