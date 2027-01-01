@@ -1,8 +1,8 @@
 {
-  "version": "2.51.41",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.41.zip",
-  "sha256": "44f7cbe3e27c2d75129ab84e5209e5a382aa52c75205ac1eeb4649f941158dcf",
-  "sig": "v0cJfIrs0IZpBULLz6z6QuSBTBk4Mt6tzfkv2fpqsNXOBPU0eJxCb4AiXnGOzFHQFrT3kuE/wimYCEa/paV1DA==",
+  "version": "2.51.42",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.42.zip",
+  "sha256": "8f73562ac1d8c252ef46dd88c0bd66244dc29add70f30bf37559fd8f1b7756a1",
+  "sig": "s9OoVfrTyXAnBydIx07W3YO3f6OSkIXn8JqEw+VHhbUx2N1+tUL11FZGR0m+nUQxWl2QnZ47hx4DYvx8eE8hCg==",
   "notes": [
     "🕐 Si tu PC tuvo la fecha mal puesta (adelantada o atrasada) y la corriges, tu licencia y tu prueba gratis se arreglan solas al conectarte",
     "🐢 Con el Modo ligero, los juegos dibujan a 30 cuadros por segundo: tu laptop trabaja mucho menos y los juegos se ven igual",
