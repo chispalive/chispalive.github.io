@@ -1,16 +1,12 @@
 {
-  "version": "2.51.37",
-  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.37.zip",
-  "sha256": "0312fe5085e557a441ef0b29a3578caa527d78206daf7d67807c2984a81225d6",
-  "sig": "Gnis/bl9bPrlqZ3VmcYoCC9Ey1Q2rdcYYaiWan2nzhGdto8VfUL6nOwyAfys25CQ1JuLtwmcDR7MmeQ8/3PVBQ==",
+  "version": "2.51.39",
+  "zip": "https://chispalive.github.io/updates/ChispaLive-2.51.39.zip",
+  "sha256": "3d31e0ca2ffd356f21556cf1bf74b3243051fb56b94228ce5c9e140f629febda",
+  "sig": "7FonW6b5saTxV1/wwsaNNTwQGE1jmoSAYEH+MKQDVu+oPBELSfNkMrP2NxT1kY43I+ydD28dh0nwt1Lyop04Ag==",
   "notes": [
-    "🐻 El oso te saluda, baila en Inicio, señala en las guías y salta cuando te conectas",
-    "🎤 En la Voz del chat, el oso mueve la boca cuando la voz lee los mensajes",
-    "🐢 Con el Modo ligero el oso se queda quieto en todas las pantallas (también en la Voz del chat), al momento de activarlo",
-    "💡 Si tu laptop es de gama baja o se traba, la app te sugiere el Modo ligero para que tu live vaya fluido",
-    "⚡ El panel abre siempre a la primera, también en PCs lentas",
-    "📱 El control del celular se reconecta solo si reinicias ChispaLive",
-    "🎄 Incluye las fechas nuevas del sorteo: código hasta el 31 y ruleta el 1 de enero"
+    "📸 Las fotos de perfil de tus viewers ahora cargan siempre en el live (LIVE Studio y OBS), no solo en el panel: Spin Royale, Guerra de muñequitos y todos los juegos",
+    "🙂 Si una foto no se puede cargar, sale una carita con su nombre en vez de un cuadro vacío",
+    "✅ Todo lo demás funciona igual que en la 2.51.37"
   ],
-  "fecha": "2026-12-27"
+  "fecha": "2027-01-01"
 }
